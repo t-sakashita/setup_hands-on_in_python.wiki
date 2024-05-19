@@ -66,7 +66,7 @@ pip install jupyter
 
 ## 備考
 
-WSL2は（コマンドラインからではなく）、Windows StoreのGUIからインストールする方法を用いる方法を推奨した方が良さそう。
+WSL2は、（コマンドラインからではなく）、Windows StoreのGUIからインストールする方法を用いる方法を推奨した方が良さそう。
 https://www.kkaneko.jp/tools/wsl/wsl2.html
 
 このインストール方法であれば、Ubuntuのコマンドライン上から、X Windowアプリを実行できる。（アプリは別ウインドウで開く）
