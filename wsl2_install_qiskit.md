@@ -30,7 +30,7 @@ python3 -m venv .venv
 ```
 
 ```bash
-source .venv/bin/active
+source .venv/bin/activate
 ```
 
 検討事項：
