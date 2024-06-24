@@ -163,6 +163,13 @@ ubuntu ALL=(JUPYTER_USERS) NOPASSWD:JUPYTER_CMD
 sudo usermod -aG sudo user01
 ```
 
+
+実行テスト
+```sh
+sudo -u ubuntu sudo -n -u $USER .venv/bin/sudospawner --help
+```
+
+
 ### AWSのWebページからの設定
 
 セキュリティグループを作成し、以下のインバウンドルールを設定
