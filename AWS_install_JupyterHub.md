@@ -106,6 +106,12 @@ http://xx.xxx.xxx.xx/.well-known/pki-validation/086C09D8DF790E334DF443E0877AACCD
 テキストファイルをZeroSSLのアカウントからverifyする。
 
 
+（必要に応じて）apache2の再起動
+```sh
+systemctl restart apache2
+```
+
+
 ## JupyterHubの設定ファイルの作成
 
 jupyterhub_config.pyの内容
