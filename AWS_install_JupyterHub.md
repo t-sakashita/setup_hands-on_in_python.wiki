@@ -153,6 +153,8 @@ sudo usermod -aG sudo user01
 sudo .venv/bin/jupyterhub --ip='0.0.0.0' -f jupyterhub_config.py
 ```
 
+セキュリティグループを作成し、インバウンドルールを追加
+
 add_user.shに作成
 
 
