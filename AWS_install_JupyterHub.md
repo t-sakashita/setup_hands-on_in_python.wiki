@@ -55,6 +55,12 @@ pip install jupyterhub-sudospawner
 apt install apache2
 ```
 
+ダウンロードしたverify用のテキスト置き場の作成
+```
+sudo mkdir /var/www/html/.well-known
+sudo mkdir /var/www/html/.well-known/pki-validation
+```
+
 ダウンロードした鍵のコピー
 ```sh
 sudo mkdir /var/www/cert
