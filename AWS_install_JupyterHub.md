@@ -60,11 +60,15 @@ pip install jupyterhub-sudospawner
 
 ### サーバ証明書の発行
 
-URLではなく、IPアドレスを認証させたい。そのため、ZeroSSLを用いる。
+URLではなく、IPアドレスをhttpsで認証させたい。
+そのため、ZeroSSLを用いる。
 https://asnokaze.hatenablog.com/entry/2021/01/18/232358
 
 ZeroSSLのアカウントを作成する。
 HTTP file uploadを選択する。
+
+verify用のテキスト.txtのアップロードのため、Webサーバを構築する。
+Webサーバには、apache2やnginxなどがある。
 
 apache2のインストール
 ```sh
