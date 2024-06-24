@@ -287,6 +287,11 @@ pipがないので、インストール
 sudo yum install pip
 ```
 
+```sh
+sudo python3 -m pip install jupyterhub jupyterlab notebook sudospawner
+```
+python3のバージョンは古いかも。
+
 https://dev.classmethod.jp/articles/al2-jupyterhub/
 
 
