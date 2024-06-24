@@ -299,9 +299,11 @@ sudo yum -y install git
 ```
 
 ```sh
+sudo yum install emacs
 ```
 
 ```sh
+sudo emacs ../../opt/jupyterhub/jupyterhub_config.py
 ```
 
 https://dev.classmethod.jp/articles/al2-jupyterhub/
