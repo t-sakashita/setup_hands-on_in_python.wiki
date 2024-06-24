@@ -303,6 +303,12 @@ sudo pip3 install configurable-http-proxy
 ```
 
 ```sh
+curl -sL https://rpm.nodesource.com/setup_22.x | sudo -E bash -
+```
+
+### 設定ファイルの作成
+
+```sh
 sudo yum install emacs
 ```
 
