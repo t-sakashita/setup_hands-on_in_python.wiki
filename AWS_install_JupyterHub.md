@@ -61,6 +61,7 @@ pip install jupyterhub-sudospawner
 URLではなく、IPアドレスを認証させたい。そのため、ZeroSSLを用いる。
 https://asnokaze.hatenablog.com/entry/2021/01/18/232358
 
+ZeroSSLのアカウントを作成する。
 HTTP file uploadを選択する。
 
 apache2のインストール
