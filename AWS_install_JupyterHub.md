@@ -210,3 +210,9 @@ add_user.shを作成
 
 
 ## Amazon Linux編
+
+## 環境構築の自動化
+
+AWS CLIのインストール
+MacBookProにGUIでインストールした。
+https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/getting-started-install.html
