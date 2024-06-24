@@ -148,12 +148,22 @@ ubuntu ALL=(JUPYTER_USERS) NOPASSWD:JUPYTER_CMD
 sudo usermod -aG sudo user01
 ```
 
+
+セキュリティグループを作成し、インバウンドルールを追加
+
+
+
+### 実行テスト
+
 起動コマンド
 ```sh
 sudo .venv/bin/jupyterhub --ip='0.0.0.0' -f jupyterhub_config.py
 ```
 
-セキュリティグループを作成し、インバウンドルールを追加
+Webブラウザからhttps://xx.xxx.xxx.xx:8000/にアクセスすると、JupyterHubが見れる。
+http://xx.xxx.xxx.xx:8000/にWebブラウザからアクセスしても、https://xx.xxx.xxx.xx:8000/に転送される。
+
+
 
 add_user.shに作成
 
