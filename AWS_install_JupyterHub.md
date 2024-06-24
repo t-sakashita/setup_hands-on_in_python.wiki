@@ -282,3 +282,7 @@ add_user.shを作成
 AWS CLIのインストール
 MacBookProにGUIでインストールした。
 https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/getting-started-install.html
+
+## 疑問
+
+* HTTPはver.1が良いのか？
