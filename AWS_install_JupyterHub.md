@@ -304,6 +304,7 @@ sudo pip3 install configurable-http-proxy
 
 ```sh
 curl -sL https://rpm.nodesource.com/setup_22.x | sudo -E bash -
+sudo yum install nodejs -y
 ```
 
 ### 設定ファイルの作成
