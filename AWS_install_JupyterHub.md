@@ -282,17 +282,20 @@ yumのアップデート
 sudo yum -y update
 ```
 
-pipがないので、インストール
 ```sh
-sudo yum install pip
+sudo python3 -m pip install --upgrade pip 
 ```
 
 ```sh
 sudo python3 -m pip install jupyterhub jupyterlab notebook sudospawner
 ```
+
 python3のバージョンは古いかも。
 
+npmインストール用（不要？）
 ```sh
+sudo yum -y install gcc-c++
+sudo yum -y install git
 ```
 
 ```sh
