@@ -82,6 +82,9 @@ apache2の再起動
 systemctl restart apache2
 ```
 
+Webブラウザ上で、以下が表示できるかを確認する。
+http://xx.xxx.xxx.xx/.well-known/pki-validation/086C09D8DF790E334DF443E0877AACCD.txt
+
 jupyterhub_config.pyの内容
 ```
 # Configuration file for jupyterhub.
