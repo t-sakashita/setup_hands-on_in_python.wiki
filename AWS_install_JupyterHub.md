@@ -50,7 +50,9 @@ pip install configurable-http-proxy
 pip install jupyterhub-sudospawner
 ```
 
-公開サーバ認証
+### 公開サーバ認証
+
+apache2のインストール
 ```sh
 apt install apache2
 ```
@@ -75,6 +77,7 @@ sudo cp ~/13.239.176.61/private.key  /var/www/cert/
 sudo cp /etc/apache2/sites-available/default-ssl.conf  /etc/apache2/sites-available/default-ssl.conf.backup 
 ```
 
+apache2の再起動
 ```sh
 systemctl restart apache2
 ```
