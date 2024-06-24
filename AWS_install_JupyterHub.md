@@ -55,6 +55,14 @@ pip install jupyterhub-sudospawner
 apt install apache2
 ```
 
+ダウンロードした鍵のコピー
+```sh
+sudo mkdir /var/www/cert
+sudo cp ~/13.239.176.61/ca_bundle.crt  /var/www/cert/
+sudo cp ~/13.239.176.61/certificate.crt  /var/www/cert/
+sudo cp ~/13.239.176.61/private.key  /var/www/cert/
+```
+
 元の設定ファイルのバックアップ
 ```sh
 sudo cp /etc/apache2/sites-available/default-ssl.conf  /etc/apache2/sites-available/default-ssl.conf.backup 
