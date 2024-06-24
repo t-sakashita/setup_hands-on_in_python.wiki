@@ -92,6 +92,26 @@ apache2の起動
 systemctl start apache2
 ```
 
+（必要に応じて）apache2の再起動
+```sh
+systemctl restart apache2
+```
+
+Webブラウザ上で、以下が表示できるかを確認する。
+http://xx.xxx.xxx.xx/.well-known/pki-validation/086C09D8DF790E334DF443E0877AACCD.txt
+
+テキストファイルをZeroSSLのアカウントからverifyする。
+
+
+証明書と秘密鍵の一式をダウンロードして解凍し、サーバへコピー
+```sh
+sudo mkdir /var/www/cert
+sudo cp ~/13.239.176.61/ca_bundle.crt  /var/www/cert/
+sudo cp ~/13.239.176.61/certificate.crt  /var/www/cert/
+sudo cp ~/13.239.176.61/private.key  /var/www/cert/
+```
+
+（必要はないが、）apache2でもhttpsでアクセスできるかを試してみる。
 /etc/apache2/sites-available/default-ssl.confを書き換える。
 ```
 <VirtualHost *:443>
@@ -122,26 +142,6 @@ systemctl start apache2
 fSSLCertificateFile /var/www/cert/certificate.crt
 SSLCertificateKeyFile /var/www/cert/private.key
 SSLCertificateChainFile /var/www/cert/ca_bundle.crt
-```
-
-
-（必要に応じて）apache2の再起動
-```sh
-systemctl restart apache2
-```
-
-Webブラウザ上で、以下が表示できるかを確認する。
-http://xx.xxx.xxx.xx/.well-known/pki-validation/086C09D8DF790E334DF443E0877AACCD.txt
-
-テキストファイルをZeroSSLのアカウントからverifyする。
-
-
-証明書と秘密鍵の一式をダウンロードして解凍し、サーバへコピー
-```sh
-sudo mkdir /var/www/cert
-sudo cp ~/13.239.176.61/ca_bundle.crt  /var/www/cert/
-sudo cp ~/13.239.176.61/certificate.crt  /var/www/cert/
-sudo cp ~/13.239.176.61/private.key  /var/www/cert/
 ```
 
 
