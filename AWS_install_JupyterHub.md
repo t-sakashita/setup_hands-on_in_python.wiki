@@ -37,4 +37,9 @@ EmacsのCUI版をインストール
 snap install emacs --classic
 ```
 
+Jupyterlabの日本語化
+```sh
+pip install jupyterlab-language-pack-ja-JP
+```
+
 ## Amazon Linux編
