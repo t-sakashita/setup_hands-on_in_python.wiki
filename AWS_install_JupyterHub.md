@@ -182,7 +182,7 @@ http://xx.xxx.xxx.xx:8000/にWebブラウザからアクセスしても、https:
 
 
 
-add_user.shに作成
+add_user.shを作成
 
 
 ## Amazon Linux編
