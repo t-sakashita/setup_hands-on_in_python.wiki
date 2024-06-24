@@ -59,6 +59,7 @@ apt install apache2
 ```
 sudo mkdir /var/www/html/.well-known
 sudo mkdir /var/www/html/.well-known/pki-validation
+sudo cp ~/086C09D8DF790E334DF443E0877AACCD.txt /var/www/html/.well-known/pki-validation/
 ```
 
 ダウンロードした鍵のコピー
