@@ -50,6 +50,7 @@ jupyterlabを起動し、メニューの`Settings>Settings Editor>JSON Settings 
 
 参考：https://qiita.com/gomi1994/items/b6cdca6e76e58c51b9a1
 
+以下は不要
 ```sh
 pip install configurable-http-proxy
 ```
@@ -57,6 +58,8 @@ pip install configurable-http-proxy
 ```sh
 pip install jupyterhub-sudospawner
 ```
+
+https://zenn.dev/ymd65536/articles/b9962cbd86687f
 
 ### サーバ証明書の発行
 
