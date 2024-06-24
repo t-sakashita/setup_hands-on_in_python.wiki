@@ -143,6 +143,10 @@ c.MappingKernelManager.cull_idle_timeout = 3 * 24 * 60 * 60
 
 ### sudoersの設定
 
+アカウントの想定：
+* sudospawnerを代表して実行するアカウント名: ubuntu
+* 一般ユーザのアカウント名：user01
+
 /etc/sudoers.d/sud
 ```
 # comma-separated list of users that can spawn single-user servers
