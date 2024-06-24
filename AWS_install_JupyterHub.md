@@ -126,6 +126,23 @@ c.NotebookApp.shutdown_no_activity_timeout = 30 * 24 * 60 * 60
 c.MappingKernelManager.cull_idle_timeout = 3 * 24 * 60 * 60
 ```
 
+### sudoersの設定
+
+/etc/sudoers.d/sud
+```
+# comma-separated list of users that can spawn single-user servers
+# this should include all of your Hub users
+Runas_Alias JUPYTER_USERS = ubuntu, user01
+
+# the command(s) the Hub can run on behalf of the above users without needing a password
+# the exact path may differ, depending on how sudospawner was installed
+Cmnd_Alias JUPYTER_CMD = /home/ubuntu/test/.venv/bin/sudospawner
+
+# actually give the Hub user permission to run the above command on behalf
+# of the above users without prompting for a password
+ubuntu ALL=(JUPYTER_USERS) NOPASSWD:JUPYTER_CMD
+```
+
 起動コマンド
 ```sh
 sudo .venv/bin/jupyterhub --ip='0.0.0.0' -f jupyterhub_config.py
