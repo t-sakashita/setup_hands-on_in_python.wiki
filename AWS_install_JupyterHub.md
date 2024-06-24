@@ -299,6 +299,10 @@ sudo yum -y install git
 ```
 
 ```sh
+sudo pip3 install configurable-http-proxy
+```
+
+```sh
 sudo yum install emacs
 ```
 
