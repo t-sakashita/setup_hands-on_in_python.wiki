@@ -105,6 +105,38 @@ http://xx.xxx.xxx.xx/.well-known/pki-validation/086C09D8DF790E334DF443E0877AACCD
 
 テキストファイルをZeroSSLのアカウントからverifyする。
 
+/etc/apache2/sites-available/default-ssl.confの書き換え
+```
+<VirtualHost *:443>
+	ServerAdmin webmaster@localhost
+
+	DocumentRoot /var/www/html
+
+	# Available loglevels: trace8, ..., trace1, debug, info, notice, warn,
+	# error, crit, alert, emerg.
+	# It is also possible to configure the loglevel for particular
+	# modules, e.g.
+	#LogLevel info ssl:warn
+
+	ErrorLog ${APACHE_LOG_DIR}/error.log
+	CustomLog ${APACHE_LOG_DIR}/access.log combined
+
+	# For most configuration files from conf-available/, which are
+	# enabled or disabled at a global level, it is possible to
+	# include a line for only one particular virtual host. For example the
+	# following line enables the CGI configuration for this host only
+	# after it has been globally disabled with "a2disconf".
+	#Include conf-available/serve-cgi-bin.conf
+
+	#   SSL Engine Switch:
+	#   Enable/Disable SSL for this virtual host.
+	SSLEngine on
+
+fSSLCertificateFile /var/www/cert/certificate.crt
+SSLCertificateKeyFile /var/www/cert/private.key
+SSLCertificateChainFile /var/www/cert/ca_bundle.crt
+```
+
 
 （必要に応じて）apache2の再起動
 ```sh
