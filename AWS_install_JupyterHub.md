@@ -56,7 +56,7 @@ pip install configurable-http-proxy
 pip install jupyterhub-sudospawner
 ```
 
-### 公開サーバ証明書の作成
+### サーバ証明書の発行
 
 URLではなく、IPアドレスを認証させたい。そのため、ZeroSSLを用いる。
 https://asnokaze.hatenablog.com/entry/2021/01/18/232358
