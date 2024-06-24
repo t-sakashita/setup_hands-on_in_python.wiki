@@ -143,9 +143,17 @@ Cmnd_Alias JUPYTER_CMD = /home/ubuntu/test/.venv/bin/sudospawner
 ubuntu ALL=(JUPYTER_USERS) NOPASSWD:JUPYTER_CMD
 ```
 
+ユーザuser01をグループsudoへ追加
+```sh
+sudo usermod -aG sudo user01
+```
+
 起動コマンド
 ```sh
 sudo .venv/bin/jupyterhub --ip='0.0.0.0' -f jupyterhub_config.py
 ```
+
+add_user.shに作成
+
 
 ## Amazon Linux編
