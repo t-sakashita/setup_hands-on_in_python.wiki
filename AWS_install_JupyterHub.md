@@ -144,6 +144,11 @@ SSLCertificateKeyFile /var/www/cert/private.key
 SSLCertificateChainFile /var/www/cert/ca_bundle.crt
 ```
 
+以降は不要なので、apache2を停止する。
+```sh
+sudo  apachectl stop
+```
+
 
 ## JupyterHubの設定ファイルの作成
 
