@@ -292,6 +292,16 @@ sudo python3 -m pip install jupyterhub jupyterlab notebook sudospawner
 ```
 python3のバージョンは古いかも。
 
+```sh
+```
+
+```sh
+sudo yum instal npm
+```
+
+```sh
+```
+
 https://dev.classmethod.jp/articles/al2-jupyterhub/
 
 
