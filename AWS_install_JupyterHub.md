@@ -136,7 +136,7 @@ systemctl restart apache2
 ```
 
 
-ダウンロードした証明書と秘密鍵のコピー
+証明書と秘密鍵の一式をダウンロードして解凍し、サーバへコピー
 ```sh
 sudo mkdir /var/www/cert
 sudo cp ~/13.239.176.61/ca_bundle.crt  /var/www/cert/
