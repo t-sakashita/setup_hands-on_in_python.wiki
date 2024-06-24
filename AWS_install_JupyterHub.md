@@ -37,10 +37,16 @@ EmacsのCUI版をインストール
 snap install emacs --classic
 ```
 
-Jupyterlabの日本語化
+### Jupyterlabの日本語化
 ```sh
 pip install jupyterlab-language-pack-ja-JP
 ```
+jupyterlabを起動し、メニューの`Settings>Settings Editor>JSON Settings Editor`を開いて、Languageを以下に設定すると、メニューが日本語になった。
+```json
+    "locale": "ja_JP"
+```
+
+参考：https://qiita.com/gomi1994/items/b6cdca6e76e58c51b9a1
 
 ```sh
 pip install configurable-http-proxy
