@@ -42,4 +42,8 @@ Jupyterlabの日本語化
 pip install jupyterlab-language-pack-ja-JP
 ```
 
+```sh
+pip install configurable-http-proxy
+```
+
 ## Amazon Linux編
