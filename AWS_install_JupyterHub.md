@@ -295,14 +295,18 @@ sudo python3 -m pip install jupyterhub jupyterlab notebook sudospawner
 
 python3のバージョンは古いかも。
 
-npmインストール用（不要？）
+npmインストール用
 ```sh
 sudo yum -y install gcc-c++
 sudo yum -y install git
 ```
 
 ```sh
-sudo pip3 install configurable-http-proxy
+git clone https://github.com/creationix/nvm.git ~/.nvm
+source ~/.nvm/nvm.sh
+nvm install 14.19.3
+nvm use v14.19.3
+npm install -g configurable-http-proxy
 ```
 
 ```sh
