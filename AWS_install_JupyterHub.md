@@ -190,7 +190,7 @@ c.NotebookApp.shutdown_no_activity_timeout = 30 * 24 * 60 * 60
 c.MappingKernelManager.cull_idle_timeout = 3 * 24 * 60 * 60
 ```
 
-以下は、httpからhttpsであるが、機能しなかった。
+なお、以下は、httpからhttpsであるが、機能しなかった。
 ```python
 c.ConfigurableHTTPProxy.command = ['configurable-http-proxy', '–redirect-port', '8000', '–redirect-to', '443']
 ```
