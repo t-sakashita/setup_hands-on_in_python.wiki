@@ -2,11 +2,13 @@
 
 ## Ubuntu編
 
+aptのアップデート
 ```sh
 sudo apt update
 sudo apt upgrade
 ```
 
+Pythonのインストール
 ```sh
 sudo apt install python3-pip
 sudo apt install python3-venv
