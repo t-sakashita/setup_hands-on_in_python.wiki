@@ -94,5 +94,9 @@ c.NotebookApp.shutdown_no_activity_timeout = 30 * 24 * 60 * 60
 c.MappingKernelManager.cull_idle_timeout = 3 * 24 * 60 * 60
 ```
 
+起動コマンド
+```sh
+sudo .venv/bin/jupyterhub --ip='0.0.0.0' -f jupyterhub_config.py
+```
 
 ## Amazon Linux編
