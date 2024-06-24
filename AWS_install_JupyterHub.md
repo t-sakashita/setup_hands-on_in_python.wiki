@@ -112,6 +112,10 @@ sudo cp ~/13.239.176.61/private.key  /var/www/cert/
 ```
 
 （必要はないが、）apache2でもhttpsでアクセスできるかを試してみる。
+```sh
+sudo a2enmod ssl
+```
+
 /etc/apache2/sites-available/default-ssl.confを書き換える。
 ```
 <VirtualHost *:443>
