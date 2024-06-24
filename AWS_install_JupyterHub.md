@@ -277,6 +277,16 @@ add_user.shを作成
 
 ## Amazon Linux編
 
+yumのアップデート
+```sh
+sudo yum -y update
+```
+
+pipがないので、インストール
+```sh
+sudo yum install pip
+```
+
 https://dev.classmethod.jp/articles/al2-jupyterhub/
 
 
