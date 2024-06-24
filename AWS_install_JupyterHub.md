@@ -46,4 +46,49 @@ pip install jupyterlab-language-pack-ja-JP
 pip install configurable-http-proxy
 ```
 
+jupyterhub_config.pyの内容
+```
+# Configuration file for jupyterhub.
+
+c = get_config()  #noqa
+
+# SSLは使わない
+#c.JupyterHub.confirm_no_ssl = True
+c.JupyterHub.base_url = '/'
+
+c.JupyterHub.ssl_cert = '/var/www/cert/certificate.crt'
+c.JupyterHub.ssl_key = '/var/www/cert/private.key'
+
+#c.JupyterHub.bind_url = 'http://0.0.0.0:8000'
+
+#c.ConfigurableHTTPProxy.command = ['configurable-http-proxy', '–redirect-port', '8000', '–redirect-to', '443']
+
+# 管理ユーザーの指定
+c.Authenticator.admin_users = {'jupyter_admin'}
+c.Authenticator.allowed_users = {'user00', 'user01'}
+# ログイン => ログアウト実行後、再度ログイン時認証失敗する現象を回避
+c.PAMAuthenticator.open_sessions = False
+
+# ノートブックディレクトリの指定
+c.Spawner.notebook_dir = '/opt/notebooks'
+# JupyterLabがベースなので/labで固定
+c.Spawner.default_url = '/lab'
+
+# JupyterHubの管理画面でユーザー作成時にLinuxユーザーも作成する
+c.LocalAuthenticator.create_system_users=True
+# ユーザー作成時に実行するスクリプトを指定
+c.LocalAuthenticator.add_user_cmd = ['./add_user.sh']
+
+# Spawnerを指定
+c.JupyterHub.spawner_class='sudospawner.SudoSpawner'
+c.SudoSpawner.sudospawner_path = '/home/ubuntu/test/.venv/bin/sudospawner'
+#c.Spawner.cmd = '/home/ubuntu/test/.venv/bin/sudospawner'
+#c.Spawner.cmd = ['/home/ubuntu/test/.venv/bin/jupyterhub-singleuser']
+
+# 自動終了設定
+c.NotebookApp.shutdown_no_activity_timeout = 30 * 24 * 60 * 60
+c.MappingKernelManager.cull_idle_timeout = 3 * 24 * 60 * 60
+```
+
+
 ## Amazon Linux編
