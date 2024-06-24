@@ -299,7 +299,6 @@ sudo yum -y install git
 ```
 
 ```sh
-sudo yum instal npm
 ```
 
 ```sh
