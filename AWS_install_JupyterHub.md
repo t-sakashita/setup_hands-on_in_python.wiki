@@ -52,12 +52,17 @@ pip install jupyterhub-sudospawner
 
 ### 公開サーバ認証
 
+URLではなく、IPアドレスを認証させたい。そのため、ZeroSSLを用いる。
+https://asnokaze.hatenablog.com/entry/2021/01/18/232358
+
+HTTP file uploadを選択する。
+
 apache2のインストール
 ```sh
 apt install apache2
 ```
 
-ダウンロードしたverify用のテキスト置き場の作成
+ダウンロードしたverify用のテキスト.txtをWebサーバ上の指定された場所に置く。
 ```
 sudo mkdir /var/www/html/.well-known
 sudo mkdir /var/www/html/.well-known/pki-validation
