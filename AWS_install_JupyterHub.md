@@ -46,6 +46,10 @@ pip install jupyterlab-language-pack-ja-JP
 pip install configurable-http-proxy
 ```
 
+```sh
+pip install jupyterhub-sudospawner
+```
+
 jupyterhub_config.pyの内容
 ```
 # Configuration file for jupyterhub.
