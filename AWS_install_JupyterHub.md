@@ -277,6 +277,9 @@ add_user.shを作成
 
 ## Amazon Linux編
 
+https://dev.classmethod.jp/articles/al2-jupyterhub/
+
+
 ## 環境構築の自動化
 
 AWS CLIのインストール
