@@ -75,7 +75,7 @@ apache2のインストール
 apt install apache2
 ```
 
-ダウンロードしたverify用のテキスト.txtをWebサーバ上の指定された場所に置く。
+verify用のテキスト.txtをダウンロードして、Webサーバ上の指定された場所に置く。
 ```
 sudo mkdir /var/www/html/.well-known
 sudo mkdir /var/www/html/.well-known/pki-validation
