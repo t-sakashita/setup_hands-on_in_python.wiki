@@ -213,7 +213,7 @@ sudo .venv/bin/jupyterhub --ip='0.0.0.0' -f jupyterhub_config.py
 ```
 
 Webブラウザからhttps://xx.xxx.xxx.xx:8000/にアクセスすると、JupyterHubが見れる。
-http://xx.xxx.xxx.xx:8000/にアクセスしても、https://xx.xxx.xxx.xx:8000/に転送される。
+http://xx.xxx.xxx.xx:8000/にアクセスすると、https://xx.xxx.xxx.xx:8000/に転送される。
 
 
 
