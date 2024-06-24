@@ -55,6 +55,11 @@ pip install jupyterhub-sudospawner
 apt install apache2
 ```
 
+元の設定ファイルのバックアップ
+```sh
+sudo cp /etc/apache2/sites-available/default-ssl.conf  /etc/apache2/sites-available/default-ssl.conf.backup 
+```
+
 jupyterhub_config.pyの内容
 ```
 # Configuration file for jupyterhub.
