@@ -92,12 +92,7 @@ apache2の起動
 systemctl start apache2
 ```
 
-Webブラウザ上で、以下が表示できるかを確認する。
-http://xx.xxx.xxx.xx/.well-known/pki-validation/086C09D8DF790E334DF443E0877AACCD.txt
-
-テキストファイルをZeroSSLのアカウントからverifyする。
-
-/etc/apache2/sites-available/default-ssl.confの書き換え
+/etc/apache2/sites-available/default-ssl.confを書き換える。
 ```
 <VirtualHost *:443>
 	ServerAdmin webmaster@localhost
@@ -134,6 +129,11 @@ SSLCertificateChainFile /var/www/cert/ca_bundle.crt
 ```sh
 systemctl restart apache2
 ```
+
+Webブラウザ上で、以下が表示できるかを確認する。
+http://xx.xxx.xxx.xx/.well-known/pki-validation/086C09D8DF790E334DF443E0877AACCD.txt
+
+テキストファイルをZeroSSLのアカウントからverifyする。
 
 
 証明書と秘密鍵の一式をダウンロードして解凍し、サーバへコピー
