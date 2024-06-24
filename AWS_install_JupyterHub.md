@@ -60,6 +60,10 @@ apt install apache2
 sudo cp /etc/apache2/sites-available/default-ssl.conf  /etc/apache2/sites-available/default-ssl.conf.backup 
 ```
 
+```sh
+systemctl restart apache2
+```
+
 jupyterhub_config.pyの内容
 ```
 # Configuration file for jupyterhub.
