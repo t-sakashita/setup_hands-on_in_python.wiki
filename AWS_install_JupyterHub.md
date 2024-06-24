@@ -269,7 +269,7 @@ sudo .venv/bin/jupyterhub --ip='0.0.0.0' -f jupyterhub_config.py
 
 Webブラウザからhttps://xx.xxx.xxx.xx:8000/にアクセスすると、JupyterHubが見れる。
 http://xx.xxx.xxx.xx:8000/にアクセスすると、https://xx.xxx.xxx.xx:8000/に転送される。
-
+ここで、xx.xxx.xxx.xxは、インスタンスのパブリックIPv4アドレスである。
 
 
 add_user.shを作成
