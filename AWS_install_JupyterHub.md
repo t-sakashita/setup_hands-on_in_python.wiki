@@ -50,6 +50,11 @@ pip install configurable-http-proxy
 pip install jupyterhub-sudospawner
 ```
 
+公開サーバ認証
+```sh
+apt install apache2
+```
+
 jupyterhub_config.pyの内容
 ```
 # Configuration file for jupyterhub.
