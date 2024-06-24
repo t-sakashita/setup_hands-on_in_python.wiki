@@ -148,9 +148,12 @@ ubuntu ALL=(JUPYTER_USERS) NOPASSWD:JUPYTER_CMD
 sudo usermod -aG sudo user01
 ```
 
+### AWSのWebページからの設定
 
 セキュリティグループを作成し、インバウンドルールを追加
 
+http（ポート番号8000）をターゲットグループ（UbuntuのEC2インスタンス、httpsのポート番号443）に転送するように設定した。
+ターゲットグループのインスタンスは、ALBのヘルスチェックに合格してるかを確認する。
 
 
 ### 実行テスト
