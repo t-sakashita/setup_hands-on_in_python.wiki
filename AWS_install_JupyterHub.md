@@ -305,6 +305,13 @@ sudo yum -y install gcc-c++
 sudo yum -y install git
 ```
 
+nodejsのインストール
+```sh
+curl -sL https://rpm.nodesource.com/setup_22.x | sudo -E bash -
+sudo yum install nodejs -y
+```
+
+configurable-http-proxyのインストール
 ```sh
 git clone https://github.com/creationix/nvm.git ~/.nvm
 source ~/.nvm/nvm.sh
@@ -313,11 +320,7 @@ nvm use v14.19.3
 npm install -g configurable-http-proxy
 ```
 
-```sh
-curl -sL https://rpm.nodesource.com/setup_22.x | sudo -E bash -
-sudo yum install nodejs -y
-```
-
+yumでインストールしたパッケージの実行ファイルは/usr/local/binに格納される。これを、sudoで実行したjupyterhubから見えるようにする。
 ```sh
 sudo visudo
 ```
