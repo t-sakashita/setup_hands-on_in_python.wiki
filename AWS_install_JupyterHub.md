@@ -336,7 +336,7 @@ sudo yum install emacs
 ```
 
 ```sh
-sudo emacs ../../opt/jupyterhub/jupyterhub_config.py
+sudo emacs /opt/jupyterhub/jupyterhub_config.py
 ```
 
 ```sh
