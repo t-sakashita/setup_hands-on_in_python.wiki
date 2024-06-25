@@ -357,6 +357,22 @@ https://dev.classmethod.jp/articles/al2-jupyterhub/
 sudo groupadd jupyter
 ```
 
+```sh
+sudo emacs /opt/jupyterhub/add_user.sh 
+```
+```bash
+#!/bin/bash
+
+username="${1}"
+
+# jupyterグループに所属するユーザーをパスワードを{パスワード}で作成
+sudo useradd -p $(perl -e 'print crypt("cryptseed", "{パスワード}")') -d /home/$username -G jupyter $username
+# ユーザー用のノートブックディレクトリを作成
+sudo mkdir /opt/notebooks/$username
+sudo chown $username. /opt/notebooks/$username/
+sudo chmod 750 /opt/notebooks/$username
+```
+
 ## 環境構築の自動化
 
 AWS CLIのインストール
