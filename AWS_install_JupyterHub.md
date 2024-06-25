@@ -295,6 +295,10 @@ sudo python3 -m pip install jupyterhub jupyterlab notebook sudospawner
 
 python3のバージョンは古いかも。
 
+```
+sudo pip install urllib3==1.26.6
+```
+
 npmインストール用
 ```sh
 sudo yum -y install gcc-c++
