@@ -363,7 +363,7 @@ sudo emacs /opt/jupyterhub/jupyterhub_config.py
 ```
 
 jupyterhub_config.pyの内容
-```bash
+```python
 # Configuration file for jupyterhub.
 
 c = get_config()  #noqa
