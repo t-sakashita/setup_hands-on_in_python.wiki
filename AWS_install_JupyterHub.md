@@ -314,6 +314,14 @@ curl -sL https://rpm.nodesource.com/setup_22.x | sudo -E bash -
 sudo yum install nodejs -y
 ```
 
+```sh
+sudo visudo
+```
+Defaultsに/usr/local/binを追記する。
+```
+Defaults    secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/usr/local/bin
+```
+
 ### 設定ファイルの作成
 
 ```sh
