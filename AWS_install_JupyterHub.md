@@ -417,12 +417,30 @@ sudo chmod 750 /opt/notebooks/$username
 
 ### JupyterHubの自動起動
 
+```sh
+sudo emacs /lib/systemd/system/jupyterhub.service
+```
+jupyterhub.serviceの内容
+```
+[Unit]
+Description=Jupyterhub
+
+[Service]
+User=root
+Environment="PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin:/usr/bin/sudo:/usr/bin:/root/.nvm/versions/node/v14.21.1/bin"
+ExecStart=/usr/local/bin/jupyterhub --url 0.0.0.0 -f /opt/jupyterhub/jupyterhub_config.py
+WorkingDirectory=/opt/jupyterhub
+
+[Install]
+WantedBy=multi-user.target
+```
 
 ```sh
 sudo systemctl enable jupyterhub.service
 sudo systemctl start jupyterhub.service
 sudo systemctl status jupyterhub.service
 ```
+statusの実行で、エラーが出ていないかを確認する。
 
 
 ## 環境構築の自動化
