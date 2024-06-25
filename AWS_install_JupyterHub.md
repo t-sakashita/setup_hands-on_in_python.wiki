@@ -357,9 +357,6 @@ Retype new password:
 [ec2-user@ip-172-31-28-89 ~]$ sudo mkdir /opt/notebooks/shared
 sudo groupadd jupyter
 [ec2-user@ip-172-31-28-89 ~]$ sudo chown -R jupyter_admin:jupyter /opt/notebooks/
-chown: invalid group: ‘jupyter_admin:jupyter’
-[ec2-user@ip-172-31-28-89 ~]$ pwd
-/home/ec2-user
 sudo mkdir ../../opt/jupyterhub
 ```
 
