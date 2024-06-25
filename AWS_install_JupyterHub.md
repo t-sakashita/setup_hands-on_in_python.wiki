@@ -357,6 +357,7 @@ Retype new password:
 [ec2-user@ip-172-31-28-89 ~]$ sudo chown jupyter_admin. /opt/notebooks/jupyter_admin/
 [ec2-user@ip-172-31-28-89 ~]$ sudo chmod 750 /opt/notebooks/jupyter_admin
 [ec2-user@ip-172-31-28-89 ~]$ sudo mkdir /opt/notebooks/shared
+sudo groupadd jupyter
 [ec2-user@ip-172-31-28-89 ~]$ sudo chown -R jupyter_admin:jupyter /opt/notebooks/
 chown: invalid group: ‘jupyter_admin:jupyter’
 [ec2-user@ip-172-31-28-89 ~]$ pwd
@@ -367,10 +368,6 @@ sudo mkdir ../../opt/jupyterhub
 https://dev.classmethod.jp/articles/al2-jupyterhub/
 
 ### ユーザの作成
-
-```sh
-sudo groupadd jupyter
-```
 
 ```sh
 sudo emacs /opt/jupyterhub/add_user.sh 
