@@ -351,6 +351,11 @@ sudo mkdir ../../opt/jupyterhub
 
 https://dev.classmethod.jp/articles/al2-jupyterhub/
 
+### ユーザの作成
+
+```sh
+sudo groupadd jupyter
+```
 
 ## 環境構築の自動化
 
