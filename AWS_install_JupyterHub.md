@@ -362,6 +362,39 @@ sudo mkdir /opt/jupyterhub
 sudo emacs /opt/jupyterhub/jupyterhub_config.py
 ```
 
+jupyterhub_config.pyの内容
+```bash
+# Configuration file for jupyterhub.
+
+c = get_config()  #noqa
+
+# SSLは使わない
+c.JupyterHub.confirm_no_ssl = True
+c.JupyterHub.base_url = '/'
+
+# 管理ユーザーの指定
+c.Authenticator.admin_users = {'jupyter_admin'}
+# ノートブックディレクトリの指定
+c.Spawner.notebook_dir = '/opt/notebooks'
+# JupyterLabがベースなので/labで固定
+c.Spawner.default_url = '/lab'
+
+# JupyterHubの管理画面でユーザー作成時にLinuxユーザーも作成する
+c.LocalAuthenticator.create_system_users=True
+# ユーザー作成時に実行するスクリプトを指定
+c.LocalAuthenticator.add_user_cmd = ['/opt/jupyterhub/add_user.sh']
+
+# Spawnerを指定
+c.JupyterHub.spawner_class='sudospawner.SudoSpawner'
+c.SudoSpawner.sudospawner_path = '/usr/local/bin/sudospawner'
+
+# 自動終了設定
+c.NotebookApp.shutdown_no_activity_timeout = 30 * 24 * 60 * 60
+c.MappingKernelManager.cull_idle_timeout = 3 * 24 * 60 * 60
+
+#c.ConfigurableHTTPProxy.command = '/usr/local/bin/configurable-http-proxy'
+```
+
 https://dev.classmethod.jp/articles/al2-jupyterhub/
 
 ### ユーザの作成
