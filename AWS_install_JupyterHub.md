@@ -190,7 +190,7 @@ c.Spawner.default_url = '/lab'
 # JupyterHubの管理画面でユーザー作成時にLinuxユーザーも作成する
 c.LocalAuthenticator.create_system_users=True
 # ユーザー作成時に実行するスクリプトを指定
-c.LocalAuthenticator.add_user_cmd = ['./add_user.sh']
+c.LocalAuthenticator.add_user_cmd = ['/opt/jupyterhub/add_user.sh']
 
 # Spawnerを指定
 c.JupyterHub.spawner_class='sudospawner.SudoSpawner'
