@@ -395,13 +395,19 @@ c.MappingKernelManager.cull_idle_timeout = 3 * 24 * 60 * 60
 #c.ConfigurableHTTPProxy.command = '/usr/local/bin/configurable-http-proxy'
 ```
 
+```sh
+sudo chmod 777 /opt/jupyterhub/add_user.sh
+```
+
 https://dev.classmethod.jp/articles/al2-jupyterhub/
+
 
 ### ユーザの作成
 
 ```sh
-sudo emacs /opt/jupyterhub/add_user.sh 
+sudo emacs /opt/jupyterhub/add_user.sh
 ```
+add_user.shの内容
 ```bash
 #!/bin/bash
 
