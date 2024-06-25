@@ -335,9 +335,6 @@ Defaults    secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/usr/local/bin
 sudo yum install emacs
 ```
 
-```sh
-sudo emacs /opt/jupyterhub/jupyterhub_config.py
-```
 
 ユーザjupyter_adminの作成
 ```sh
@@ -359,6 +356,10 @@ sudo mkdir /opt/notebooks/shared
 sudo groupadd jupyter
 sudo chown -R jupyter_admin:jupyter /opt/notebooks/
 sudo mkdir /opt/jupyterhub
+```
+
+```sh
+sudo emacs /opt/jupyterhub/jupyterhub_config.py
 ```
 
 https://dev.classmethod.jp/articles/al2-jupyterhub/
