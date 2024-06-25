@@ -329,14 +329,8 @@ Defaultsに/usr/local/binを追記する。
 Defaults    secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/usr/local/bin
 ```
 
-### 設定ファイルの作成
+### ユーザjupyter_adminの作成
 
-```sh
-sudo yum install emacs
-```
-
-
-ユーザjupyter_adminの作成
 ```sh
 sudo useradd jupyter_admin
 sudo usermod -aG wheel jupyter_admin
@@ -356,6 +350,12 @@ sudo mkdir /opt/notebooks/shared
 sudo groupadd jupyter
 sudo chown -R jupyter_admin:jupyter /opt/notebooks/
 sudo mkdir /opt/jupyterhub
+```
+
+### 設定ファイルの作成
+
+```sh
+sudo yum install emacs
 ```
 
 ```sh
