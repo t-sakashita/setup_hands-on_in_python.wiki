@@ -339,10 +339,11 @@ sudo yum install emacs
 sudo emacs /opt/jupyterhub/jupyterhub_config.py
 ```
 
+ユーザjupyter_adminの作成
 ```sh
 sudo useradd jupyter_admin
-[ec2-user@ip-172-31-28-89 ~]$ sudo usermod -aG wheel jupyter_admin
-[ec2-user@ip-172-31-28-89 ~]$ sudo passwd jupyter_admin
+sudo usermod -aG wheel jupyter_admin
+sudo passwd jupyter_admin
 Changing password for user jupyter_admin.
 New password: 
 BAD PASSWORD: The password is a palindrome
@@ -350,14 +351,14 @@ Retype new password:
 ```
 
 ```sh
-[ec2-user@ip-172-31-28-89 ~]$ sudo mkdir /opt/notebooks/
-[ec2-user@ip-172-31-28-89 ~]$ sudo mkdir /opt/notebooks/jupyter_admin
-[ec2-user@ip-172-31-28-89 ~]$ sudo chown jupyter_admin. /opt/notebooks/jupyter_admin/
-[ec2-user@ip-172-31-28-89 ~]$ sudo chmod 750 /opt/notebooks/jupyter_admin
-[ec2-user@ip-172-31-28-89 ~]$ sudo mkdir /opt/notebooks/shared
+sudo mkdir /opt/notebooks/
+sudo mkdir /opt/notebooks/jupyter_admin
+sudo chown jupyter_admin. /opt/notebooks/jupyter_admin/
+sudo chmod 750 /opt/notebooks/jupyter_admin
+sudo mkdir /opt/notebooks/shared
 sudo groupadd jupyter
-[ec2-user@ip-172-31-28-89 ~]$ sudo chown -R jupyter_admin:jupyter /opt/notebooks/
-sudo mkdir ../../opt/jupyterhub
+sudo chown -R jupyter_admin:jupyter /opt/notebooks/
+sudo mkdir /opt/jupyterhub
 ```
 
 https://dev.classmethod.jp/articles/al2-jupyterhub/
