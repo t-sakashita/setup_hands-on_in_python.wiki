@@ -415,6 +415,16 @@ sudo chown $username. /opt/notebooks/$username/
 sudo chmod 750 /opt/notebooks/$username
 ```
 
+### JupyterHubの自動起動
+
+
+```sh
+sudo systemctl enable jupyterhub.service
+sudo systemctl start jupyterhub.service
+sudo systemctl status jupyterhub.service
+```
+
+
 ## 環境構築の自動化
 
 AWS CLIのインストール
