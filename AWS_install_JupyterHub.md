@@ -342,8 +342,6 @@ sudo emacs ../../opt/jupyterhub/jupyterhub_config.py
 ```sh
 sudo useradd jupyter_admin
 [ec2-user@ip-172-31-28-89 ~]$ sudo usermod -aG wheel jupyter_admin
-[ec2-user@ip-172-31-28-89 ~]$ 
-```
 [ec2-user@ip-172-31-28-89 ~]$ sudo passwd jupyter_admin
 Changing password for user jupyter_admin.
 New password: 
