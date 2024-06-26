@@ -464,6 +464,12 @@ sudo yum install httpd
 ```sh
 sudo systemctl start httpd
 ```
+Webブラウザからhttp://xxx.xxx.xxx/にアクセスして、httpのテストページが表示されるかを確かめる。
+
+```sh
+sudo mkdir /var/www/html/.well-known
+sudo mkdir /var/www/html/.well-known/pki-validation
+``
 
 https://qiita.com/miriwo/items/f08b63e40e31b0dcd73c
 https://w.atwiki.jp/sanosoft/pages/107.html
