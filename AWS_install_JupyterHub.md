@@ -465,6 +465,7 @@ sudo yum install httpd
 sudo systemctl start httpd
 ```
 
+https://qiita.com/miriwo/items/f08b63e40e31b0dcd73c
 https://w.atwiki.jp/sanosoft/pages/107.html
 
 
