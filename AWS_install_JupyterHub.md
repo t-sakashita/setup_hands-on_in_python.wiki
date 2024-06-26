@@ -461,6 +461,10 @@ journalctl -u jupyterhub.service
 sudo yum install httpd
 ```
 
+```sh
+sudo systemctl start httpd
+```
+
 https://w.atwiki.jp/sanosoft/pages/107.html
 
 
