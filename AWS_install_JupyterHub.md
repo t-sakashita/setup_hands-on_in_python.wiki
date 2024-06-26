@@ -448,6 +448,11 @@ sudo systemctl status jupyterhub.service
 ```
 statusの実行で、エラーが出ていないかを確認する。
 
+サービスのログを見る。
+```sh
+journalctl -u jupyterhub.service
+```
+
 
 ## 環境構築の自動化
 
