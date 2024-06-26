@@ -455,6 +455,12 @@ statusの実行で、エラーが出ていないかを確認する。
 journalctl -u jupyterhub.service
 ```
 
+### サーバ証明書
+
+```sh
+sudo yum install httpd
+```
+
 
 ## 環境構築の自動化
 
