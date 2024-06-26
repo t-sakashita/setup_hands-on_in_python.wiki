@@ -469,6 +469,7 @@ Webブラウザからhttp://xxx.xxx.xxx/にアクセスして、httpのテスト
 ```sh
 sudo mkdir /var/www/html/.well-known
 sudo mkdir /var/www/html/.well-known/pki-validation
+cp yyyyyyyy.txt  /var/www/html/.well-known/pki-validation
 ``
 
 https://qiita.com/miriwo/items/f08b63e40e31b0dcd73c
