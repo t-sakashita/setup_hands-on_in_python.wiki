@@ -458,3 +458,5 @@ https://docs.aws.amazon.com/ja_jp/cli/latest/userguide/getting-started-install.h
 ## 疑問
 
 * HTTPはver.1が良いのか？
+HTTPSではHTTPのver.2が使われるらしい。
+* ディスクのスワップ領域は確保した方が良いか？
