@@ -409,16 +409,17 @@ sudo emacs /opt/jupyterhub/add_user.sh
 ```
 add_user.shの内容
 ```bash
-#!/bin/bash
+#!/bin/bash                                                                                                                                                                                                                                                
 
-username="${1}"
+USERNAME="${1}"
+PASSWORD="password"
+# ユーザー追加、パスワード固定                                                                                                                                                                                                                             
+useradd -s /bin/bash -m ${USERNAME} && echo -e "${PASSWORD}\n${PASSWORD}" | passwd ${USERNAME}
+# jupyterグループに追加                                                                                                                                                                                                                                    
+gpasswd -a ${USERNAME} jupyter
 
-# jupyterグループに所属するユーザーをパスワードを{パスワード}で作成
-sudo useradd -p $(perl -e 'print crypt("cryptseed", "{パスワード}")') -d /home/$username -G jupyter $username
-# ユーザー用のノートブックディレクトリを作成
-sudo mkdir /opt/notebooks/$username
-sudo chown $username. /opt/notebooks/$username/
-sudo chmod 750 /opt/notebooks/$username
+mkdir /home/${USERNAME}/notebooks
+sudo chown -R ${USERNAME}:${USERNAME} /home/${USERNAME}
 ```
 
 ### JupyterHubの自動起動
