@@ -479,6 +479,7 @@ ZeroSSLのサイトで、"verify Domain"をクリックkする。
 証明書の置き場
 ```sh
 sudo mkdir /opt/ssl
+```
 
 圧縮ファイルを解凍し、そのディレクトリの中身をコピー
 ```sh
