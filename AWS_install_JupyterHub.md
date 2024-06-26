@@ -68,6 +68,7 @@ URLではなく、IPアドレスをhttpsで認証させたい。
 https://asnokaze.hatenablog.com/entry/2021/01/18/232358
 
 ZeroSSLのアカウントを作成する。
+90 daysが無料なので、選択する。
 HTTP file uploadを選択する。
 
 verify用のテキスト.txtのアップロードのため、Webサーバを構築する。
