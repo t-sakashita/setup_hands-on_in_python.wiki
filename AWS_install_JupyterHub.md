@@ -476,6 +476,11 @@ sudo cp yyyyyyyy.txt  /var/www/html/.well-known/pki-validation
 Webブラウザから、http://3.27.4.20/.well-known/pki-validation/yyyyyyyy.txtにアクセスできるかを確かめる。
 ZeroSSLのサイトで、"verify Domain"をクリックkする。
 
+証明書の置き場
+```sh
+sudo mkdir /opt/ssl
+```
+
 https://qiita.com/miriwo/items/f08b63e40e31b0dcd73c
 https://w.atwiki.jp/sanosoft/pages/107.html
 
