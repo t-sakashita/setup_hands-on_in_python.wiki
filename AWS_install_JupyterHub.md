@@ -489,6 +489,17 @@ sudo cp x.xx.x.xx/* /opt/ssl
 https://qiita.com/miriwo/items/f08b63e40e31b0dcd73c
 https://w.atwiki.jp/sanosoft/pages/107.html
 
+### 実習で必要なPythonパッケージのインストール
+
+qiskitをインストール
+```sh
+sudo pip install qiskit
+sudo pip install qiskit[visualization]
+sudo pip install qiskit-ibm-runtime
+sudo pip install jupyter
+```
+ここで、sudoでインストールした。
+
 
 ## 環境構築の自動化
 
