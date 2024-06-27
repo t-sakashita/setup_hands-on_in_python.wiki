@@ -500,6 +500,11 @@ sudo pip install jupyter
 ```
 ここで、sudoでインストールした。
 
+Jupyterlabの日本語化
+```sh
+sudo pip install jupyterlab-language-pack-ja-JP
+```
+
 
 ## 環境構築の自動化
 
