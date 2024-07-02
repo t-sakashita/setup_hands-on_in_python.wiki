@@ -1,4 +1,12 @@
-# ユーザ作成を行うPythonプログラム
+# ユーザアカウント作成を行うPythonプログラム
+
+https://genzouw.com/entry/2021/07/04/083700/2695/
+
+`mkpasswd`コマンドのインストール
+```sh
+sudo yum install expect
+```
+
 
 create_user.py
 ```python
