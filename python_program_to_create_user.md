@@ -114,7 +114,7 @@ def create_user_with_recording_in_file(username : str):
 
 if __name__ == '__main__':
     with open("account_list.txt", mode='a') as f:
-        for i in range(0, 10):
+        for i in range(1, 10+1):
             username = 'u' + str(i)
             create_user_with_recording_in_file(username)
 ```
