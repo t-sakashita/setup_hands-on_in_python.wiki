@@ -47,10 +47,27 @@ def create_user(username : str):
     add_user(username)
     set_password(username, password)
 
+    return password
+
+
+def get_day_time():
+    import datetime
+    dt_now = datetime.datetime.now()
+    return dt_now
+
+
+def create_user_with_recording_in_file(username : str):
+    password = create_user(username)
+    day_time = get_day_time()
+    str_line = f"{username}  {password}  {day_time}"
+    print(str_line)
+    f.write(str_line + '\n')
+
 
 if __name__ == '__main__':
-    username = 'qa'
-    create_user(username)
+    with open("account_list.txt", mode='a') as f:
+        username = 'new_user_name'
+        create_user_with_recording_in_file(username)
 ```
 
 
