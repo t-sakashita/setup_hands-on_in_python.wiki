@@ -15,31 +15,33 @@ def make_password():
 
 
 def add_user(username : str):
-    input_text = f'foo\nfoo'
     command_str = f'sudo useradd -s /bin/bash -m {username}'
-    print("command_str=", command_str)
+    #print("command_str=", command_str)
     proc = subprocess.run([command_str], capture_output=True, shell=True, check=True)#, text=True)                                            
-    print("Out=", proc.stdout.decode())
-    print("Error=", proc.stderr.decode())
-    print("args=", proc.args)
+    #print("Out=", proc.stdout.decode())
+    #print("Error=", proc.stderr.decode())
+    #print("args=", proc.args)
 
 
 def set_password(username : str, password : str):
-    print("password=", password)
+    #print("password=", password)
     input_text = f'{password}\n{password}'.encode('ascii', 'replace')
-    print("input_text=", input_text)
+    #print("input_text=", input_text)
     command_str = f'sudo passwd {username}'
     proc = subprocess.run([command_str], capture_output=True, shell=True, check=True, input = input_text)
-    print("Out=", proc.stdout.decode())
-    print("Error=", proc.stderr.decode())
-    print("args=", proc.args)
+    #print("Out=", proc.stdout.decode())
+    #print("Error=", proc.stderr.decode())
+    #print("args=", proc.args)
 
+
+def create_user(username : str):
+    password = make_password()
+    add_user(username)
+    set_password(username, password)
 
 
 if __name__ == '__main__':
-    password = make_password()
     username = 'qa'
-    add_user(username)
-    set_password(username, password)
+    create_user(username)
 ```
 
