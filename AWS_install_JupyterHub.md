@@ -385,6 +385,8 @@ c.SudoSpawner.sudospawner_path = '/usr/local/bin/sudospawner'
 c.NotebookApp.shutdown_no_activity_timeout = 30 * 24 * 60 * 60
 c.MappingKernelManager.cull_idle_timeout = 3 * 24 * 60 * 60
 
+c.Spawner.args = ["--KernelSpecManager.ensure_native_kernel=False"]
+
 #c.ConfigurableHTTPProxy.command = '/usr/local/bin/configurable-http-proxy'
 ```
 
