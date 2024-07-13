@@ -4,4 +4,6 @@
 
 * [AWSにJupyterHubをインストール](AWS_install_JupyterHub)
 
+* [Pythonパッケージのインストール](installing_python_package)
+
 * [ユーザ作成を行うPythonプログラム](python_program_to_create_user)
