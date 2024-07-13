@@ -9,6 +9,9 @@ https://genzouw.com/entry/2021/07/04/083700/2695/
 sudo yum install expect
 ```
 
+## 一つのユーザアカウントを作成
+
+コマンドラインでユーザ名を指定する。
 
 create_user.py
 ```python
