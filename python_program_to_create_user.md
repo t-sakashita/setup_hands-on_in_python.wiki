@@ -2,6 +2,8 @@
 
 https://genzouw.com/entry/2021/07/04/083700/2695/
 
+## 準備
+
 `mkpasswd`コマンドのインストール
 ```sh
 sudo yum install expect
@@ -65,8 +67,10 @@ def create_user_with_recording_in_file(username : str):
 
 
 if __name__ == '__main__':
+    import sys
+
     with open("account_list.txt", mode='a') as f:
-        username = 'new_user_name'
+        username = sys.argv[1]
         create_user_with_recording_in_file(username)
 ```
 
