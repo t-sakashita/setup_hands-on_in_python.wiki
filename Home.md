@@ -7,3 +7,5 @@
 * [Pythonパッケージのインストール](installing_python_package)
 
 * [ユーザ作成を行うPythonプログラム](python_program_to_create_user)
+* [ディレクトリを全ユーザにコピー](copying_directory_to_all_users)
+
