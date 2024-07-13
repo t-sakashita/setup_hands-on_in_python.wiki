@@ -20,14 +20,6 @@ python3 -m venv .venv
 soruce .venv/bin/activate
 ```
 
-qiskitをインストール
-```sh
-pip install qiskit
-pip install qiskit[visualization]
-pip install qiskit-ibm-runtime
-pip install jupyter
-```
-
 X Window環境をインストール（念のため）
 ```sh
 sudo apt install x11-apps
