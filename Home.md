@@ -1,6 +1,11 @@
 # Pythonを用いた講習会のPC環境のセットアップ方法
 
+## PCへのインストール
+
 * [WSL2でqiskitをインストール](wsl2_install_qiskit)
+
+
+## サーバのセットアップ
 
 * [AWSにJupyterHubをインストール](AWS_install_JupyterHub)
 
