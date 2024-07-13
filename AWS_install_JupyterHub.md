@@ -424,6 +424,7 @@ jupyterhub.serviceの内容
 ```
 [Unit]
 Description=Jupyterhub
+After=syslog.target network.target
 
 [Service]
 User=root
