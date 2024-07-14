@@ -33,10 +33,15 @@ def make_password():
 def add_user(username : str):
     command_str = f'sudo useradd -s /bin/bash -m {username}'
     #print("command_str=", command_str)
-    proc = subprocess.run([command_str], capture_output=True, shell=True, check=True)#, text=True)                                            
+    proc = subprocess.run([command_str], capture_output=True, shell=True, check=True)#, text=True)                                           
     #print("Out=", proc.stdout.decode())
     #print("Error=", proc.stderr.decode())
     #print("args=", proc.args)
+
+def make_directory(username : str, dir_name : str):
+    dir_name = f"/home/{username}/{dir_name}"
+    proc = subprocess.run([f"sudo mkdir {dir_name}"], capture_output=True, shell=True, check=True)#, text=True)
+    proc = subprocess.run([f"sudo chown {username}:{username} {dir_name}"], capture_output=True, shell=True, check=True)#, text=True)
 
 
 def set_password(username : str, password : str):
@@ -50,9 +55,18 @@ def set_password(username : str, password : str):
     #print("args=", proc.args)
 
 
+def append_bashrc():
+    proc = subprocess.run(["echo 'export PYENV_ROOT=/opt/kankyo/pyenv' >> ~/.bashrc"], capture_output=True, shell=True, check=True)
+    proc = subprocess.run(["echo 'export PATH=\"$PYENV_ROOT/bin:$PATH\"' >> ~/.bashrc"], capture_output=True, shell=True, check=True)
+    proc = subprocess.run(["echo 'export PYENV_VERSION=3.12.4' >> ~/.bashrc"], capture_output=True, shell=True, check=True)
+    proc = subprocess.run(["echo 'export PATH=\"/opt/kankyo/pyenv/shims:${PATH}\"' >> ~/.bashrc"], capture_output=True, shell=True, check=True)
+
+
 def create_user(username : str):
     password = make_password()
     add_user(username)
+    make_directory(username, "notebooks")
+    append_bashrc()
     set_password(username, password)
 
     return password
