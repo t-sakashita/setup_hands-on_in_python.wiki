@@ -63,3 +63,8 @@ sudo passwd jupyter_admin
 ```bash
 sudo mkdir /opt/jupyterhub
 ```
+
+## サーバ証明書
+
+
+https://zerossl.com/
