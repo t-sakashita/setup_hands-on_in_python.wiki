@@ -1,4 +1,19 @@
 # pyenvによる最新版Pythonのインストール
 
-共通ディレクトリにインストール
+## 準備
+
+pyenvが使うパッケージのインストール
+```bash
+sudo yum install  gcc zlib-devel bzip2-devel readline-devel sqlite sqlite-devel openssl-devel tk-devel libffi-devel xz-devel
+```
+
+## 共通ディレクトリにインストール
+
+```bash
+sudo mkdir /opt/kankyo
+cd /opt/kankyo
+sudo git clone https://github.com/pyenv/pyenv.git
+sudo src/configure
+sudo make -C src
+```
 
