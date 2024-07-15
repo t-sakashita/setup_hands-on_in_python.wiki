@@ -41,3 +41,7 @@ nvm install 14.19.3
 nvm use v14.19.3
 npm install -g configurable-http-proxy
 ```
+
+```bash
+sudo dnf install nodejs
+```
