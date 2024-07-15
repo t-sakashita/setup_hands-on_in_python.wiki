@@ -107,3 +107,10 @@ sudo cp private.key /opt/ssl/
 ```bash
 sudo jupyterhub --ip 0.0.0.0 -f /opt/jupyterhub/jupyterhub_config.py
 ```
+
+
+## インストール
+
+```bash
+sudo dnf install mkpasswd
+```
