@@ -143,7 +143,7 @@ After=syslog.target network.target
 [Service]
 User=root
 Environment="PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin:/usr/bin/sudo:/usr/bin:/root/.nvm/versions/node/v14.21.1/bin"
-ExecStart=/usr/local/bin/jupyterhub --url 0.0.0.0 -f /opt/jupyterhub/jupyterhub_config.py
+ExecStart=/usr/local/bin/jupyterhub --ip 0.0.0.0 -f /opt/jupyterhub/jupyterhub_config.py
 WorkingDirectory=/opt/jupyterhub
 
 [Install]
