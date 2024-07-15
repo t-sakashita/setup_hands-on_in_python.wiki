@@ -8,6 +8,6 @@ sudo dnf install emacs
 
 ## Pythonをインストール
 
-```
+```bash
 sudo dnf install python3-pip
 ```
