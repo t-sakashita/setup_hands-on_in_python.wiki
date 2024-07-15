@@ -28,3 +28,7 @@ sudo dnf install python3.11-pip
 ```bash
 pip3.11 install jupyterhub jupyterlab notebook sudospawner
 ```
+
+```bash
+sudo dnf install nodejs
+```
