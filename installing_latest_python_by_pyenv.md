@@ -21,5 +21,6 @@ sudo make -C src
 ```bash
 cd /opt/kankyo/pyenv/bin
 sudo -E ./pyenv install 3.12.4
+sudo -E ./pyenv global 3.12.4
 ```
 
