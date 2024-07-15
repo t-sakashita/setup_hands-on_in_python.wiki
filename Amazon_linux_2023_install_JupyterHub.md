@@ -23,7 +23,7 @@ https://techblog.ap-com.co.jp/entry/2024/04/26/083000
 ```bash
 sudo dnf install python3.11-pip
 ```
-`python3-pip`は使わない。
+注意：`python3-pip`ではなく、`python3.11-pip`を用いる。
 
 ```bash
 pip3.11 install jupyterhub jupyterlab notebook sudospawner
