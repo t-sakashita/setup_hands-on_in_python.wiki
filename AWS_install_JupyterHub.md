@@ -469,7 +469,7 @@ sudo cp yyyyyyyy.txt  /var/www/html/.well-known/pki-validation
 ```
 
 Webブラウザから、http://3.27.4.20/.well-known/pki-validation/yyyyyyyy.txtにアクセスできるかを確かめる。
-ZeroSSLのサイトで、"verify Domain"をクリックkする。
+ZeroSSLのサイトで、"verify Domain"をクリックする。
 
 証明書の置き場
 ```sh
