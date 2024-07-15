@@ -30,9 +30,14 @@ pip3.11 install jupyterhub jupyterlab notebook sudospawner
 ```
 
 ```bash
-sudo dnf install nodejs
+sudo dnf install git
 ```
 
-```bash
-sudo dnf install git
+configurable-http-proxyのインストール
+```sh
+git clone https://github.com/creationix/nvm.git ~/.nvm
+source ~/.nvm/nvm.sh
+nvm install 14.19.3
+nvm use v14.19.3
+npm install -g configurable-http-proxy
 ```
