@@ -59,7 +59,7 @@ def register_ipykernel(username : str, password : str):
     input_text = f'{password}\n'.encode('ascii', 'replace')
     sub_command = "python3 -m ipykernel install --user --name=python3.12.4 --display-name=python3.12.4"
     command_str = f"""sudo -S -u {username} sh -c '{sub_command}' """
-    proc = subprocess.run([command_str], capture_output=True, shell=True, input = input_text)
+    proc = subprocess.run([command_str], capture_output=True, shell=True, input = input_text, check=True)
     if proc.stdout.decode():  print("Out=", proc.stdout.decode())
     if proc.stderr.decode():  print("Error=", proc.stderr.decode())
     #print("args=", proc.args)
@@ -68,11 +68,9 @@ def register_ipykernel(username : str, password : str):
 def append_bashrc(username : str):
     bashrc_path = f"/home/{username}/.bashrc"
     proc = subprocess.run([f"""sudo sh -c "echo 'export PYENV_ROOT=/opt/kankyo/pyenv' >> {bashrc_path}" """], capture_output=True, shell=True, check=True)
-    proc = subprocess.run([f"""sudo sh -c "echo 'export PATH=$PYENV_ROOT/bin:$PATH' >> {bashrc_path}" """], capture_output=True, shell=True, check=True)
+    proc = subprocess.run([f"""sudo sh -c "echo 'export PATH=\\$PYENV_ROOT/bin:\\$PATH' >> {bashrc_path}" """], capture_output=True, shell=True, check=True)
     proc = subprocess.run([f"""sudo sh -c "echo 'export PYENV_VERSION=3.12.4' >> {bashrc_path}" """], capture_output=True, shell=True, check=True)
-    proc = subprocess.run([f"""sudo sh -c "echo 'export PATH=/opt/kankyo/pyenv/shims:${{PATH}}' >> {bashrc_path}" """], capture_output=True, shell=True, check=True)
-
-    proc = subprocess.run([f"""sudo sh -c "echo 'export PATH=/opt/kankyo/pyenv/shims:${{PATH}}' >> {bashrc_path}" """], capture_output=True, shell=True, check=True)
+    proc = subprocess.run([f"""sudo sh -c "echo 'export PATH=/opt/kankyo/pyenv/shims:\\${{PATH}}' >> {bashrc_path}" """], capture_output=True, shell=True, check=True)
 
 
 def create_user(username : str):
