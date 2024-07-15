@@ -21,13 +21,10 @@ https://techblog.ap-com.co.jp/entry/2024/04/26/083000
 ## Pythonをインストール
 
 ```bash
-sudo dnf install python3-pip
-```
-
-```bash
-sudo python3 -m pip install jupyterhub jupyterlab notebook sudospawner
-```
-
-```bash
 sudo dnf install python3.11-pip
+```
+`python3-pip`は使わない。
+
+```bash
+pip3.11 install jupyterhub jupyterlab notebook sudospawner
 ```
