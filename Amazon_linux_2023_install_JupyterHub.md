@@ -128,3 +128,24 @@ Jupyterhub5.0.0では、以下の行がないと、Jupyterhubにログインで�
 ```python
 c.Authenticator.allow_all = True
 ```
+
+## 自動立ち上げ
+
+```bash
+sudo emacs /lib/systemd/system/jupyterhub.service
+```
+
+```
+[Unit]
+Description=Jupyterhub
+After=syslog.target network.target
+
+[Service]
+User=root
+Environment="PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin:/usr/bin/sudo:/usr/bin:/root/.nvm/versions/node/v14.21.1/bin"
+ExecStart=/usr/local/bin/jupyterhub --url 0.0.0.0 -f /opt/jupyterhub/jupyterhub_config.py
+WorkingDirectory=/opt/jupyterhub
+
+[Install]
+WantedBy=multi-user.target
+```
