@@ -94,3 +94,10 @@ ZeroSSLのサイトで、"verify Domain"をクリックkする。
 sudo systemctl stop httpd
 ```
 
+サーバ証明書のファイルをコピー
+```sh
+sudo mkdir /opt/ssl
+sudo cp certificate.crt /opt/ssl/
+sudo cp private.key /opt/ssl/
+```
+
