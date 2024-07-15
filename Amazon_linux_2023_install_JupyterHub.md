@@ -105,5 +105,5 @@ sudo cp private.key /opt/ssl/
 ## 実行テスト：コマンドラインからJupyterhubを立ち上げる
 
 ```bash
-jupyterhub --ip 0.0.0.0 -f /opt/jupyterhub/jupyterhub_config.py
+sudo jupyterhub --ip 0.0.0.0 -f /opt/jupyterhub/jupyterhub_config.py
 ```
