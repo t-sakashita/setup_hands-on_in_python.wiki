@@ -149,3 +149,9 @@ WorkingDirectory=/opt/jupyterhub
 [Install]
 WantedBy=multi-user.target
 ```
+
+jupyterhubを登録
+```bash
+sudo systemctl enable jupyterhub.service
+sudo systemctl start jupyterhub.service
+```
