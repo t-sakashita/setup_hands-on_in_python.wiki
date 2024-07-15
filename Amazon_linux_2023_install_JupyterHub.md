@@ -86,5 +86,5 @@ sudo mkdir /var/www/html/.well-known/pki-validation
 sudo cp yyyyyyyy.txt  /var/www/html/.well-known/pki-validation
 ```
 
-Webブラウザから、http://3.27.4.20/.well-known/pki-validation/yyyyyyyy.txt にアクセスできるかを確かめる。
+Webブラウザから、http://xx.xx.xx.xx/.well-known/pki-validation/yyyyyyyy.txt にアクセスできるかを確かめる。
 ZeroSSLのサイトで、"verify Domain"をクリックkする。
