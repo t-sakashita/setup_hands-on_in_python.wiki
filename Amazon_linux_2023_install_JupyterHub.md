@@ -45,3 +45,9 @@ npm install -g configurable-http-proxy
 ```bash
 sudo dnf install nodejs
 ```
+
+## 設定ファイルの用意
+
+```bash
+sudo mkdir /opt/jupyterhub
+```
