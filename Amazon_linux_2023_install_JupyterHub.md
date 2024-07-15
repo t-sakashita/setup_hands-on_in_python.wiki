@@ -46,11 +46,17 @@ npm install -g configurable-http-proxy
 sudo dnf install nodejs
 ```
 
+
 ## jupyter_adminの作成
 
 ```bash
 sudo useradd jupyter_admin
 ```
+
+```bash
+sudo passwd jupyter_admin
+```
+
 
 ## 設定ファイルの用意
 
