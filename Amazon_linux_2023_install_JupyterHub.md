@@ -27,3 +27,7 @@ sudo dnf install python3-pip
 ```bash
 sudo python3 -m pip install jupyterhub jupyterlab notebook sudospawner
 ```
+
+```bash
+sudo dnf install python3.11-pip
+```
