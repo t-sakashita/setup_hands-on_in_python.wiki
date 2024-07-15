@@ -77,4 +77,14 @@ sudo systemctl start httpd
 ```
 
 ブラウザで、http://xx.xx.xxx.xx を開く。
-"It works!"が表示された。
+テスページ"It works!"が表示された。
+
+ファイルをサーバに置く。
+```sh
+sudo mkdir /var/www/html/.well-known
+sudo mkdir /var/www/html/.well-known/pki-validation
+sudo cp yyyyyyyy.txt  /var/www/html/.well-known/pki-validation
+```
+
+Webブラウザから、http://3.27.4.20/.well-known/pki-validation/yyyyyyyy.txtにアクセスできるかを確かめる。
+ZeroSSLのサイトで、"verify Domain"をクリックkする。
