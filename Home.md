@@ -15,3 +15,5 @@
 * [ユーザ作成を行うPythonプログラム](python_program_to_create_user)
 * [ディレクトリを全ユーザにコピー](copying_directory_to_all_users)
 
+* [pyenvによる最新版Pythonのインストール](installing_latest_python_by_pyenv)
+
