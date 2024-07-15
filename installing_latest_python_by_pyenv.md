@@ -19,6 +19,10 @@ sudo make -C src
 注意：上記のconfigureは成功しても、何も表示されない。
 
 ```bash
+export PYENV_ROOT=/opt/kankyo/pyenv
+```
+
+```bash
 cd /opt/kankyo/pyenv/bin
 sudo -E ./pyenv install 3.12.4
 sudo -E ./pyenv global 3.12.4
