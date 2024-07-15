@@ -112,5 +112,10 @@ sudo jupyterhub --ip 0.0.0.0 -f /opt/jupyterhub/jupyterhub_config.py
 ## インストール
 
 ```bash
-sudo dnf install mkpasswd
+sudo dnf install expect
+```
+
+Amazon Linux 2023では、mkpasswdではなく、mkpasswd-expectという名前：
+```sh
+mkpasswd-expect -s 0
 ```
