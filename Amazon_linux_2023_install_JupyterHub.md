@@ -46,6 +46,10 @@ npm install -g configurable-http-proxy
 sudo dnf install nodejs
 ```
 
+Jupyterlabの日本語
+```bash
+sudo pip3.11 install jupyterlab-language-pack-ja-JP
+```
 
 ## jupyter_adminの作成
 
