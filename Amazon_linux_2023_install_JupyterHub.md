@@ -32,3 +32,7 @@ pip3.11 install jupyterhub jupyterlab notebook sudospawner
 ```bash
 sudo dnf install nodejs
 ```
+
+```bash
+sudo dnf install git
+```
