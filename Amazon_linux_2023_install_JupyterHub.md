@@ -67,4 +67,10 @@ sudo mkdir /opt/jupyterhub
 ## サーバ証明書
 
 
+ZeroSSLのアカウントを作って、ログインする。
 https://zerossl.com/
+
+
+```bash
+sudo dnf install httpd
+```
