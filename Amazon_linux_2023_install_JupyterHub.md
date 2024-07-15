@@ -75,3 +75,6 @@ https://zerossl.com/
 sudo dnf install httpd
 sudo systemctl start httpd
 ```
+
+ブラウザで、http://xx.xx.xxx.xx を開く。
+"It works!"が表示された。
