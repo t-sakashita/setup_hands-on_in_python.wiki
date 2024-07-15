@@ -88,3 +88,9 @@ sudo cp yyyyyyyy.txt  /var/www/html/.well-known/pki-validation
 
 Webブラウザから、http://xx.xx.xx.xx/.well-known/pki-validation/yyyyyyyy.txt にアクセスできるかを確かめる。
 ZeroSSLのサイトで、"verify Domain"をクリックkする。
+
+使い終わったので、httpsを停止する。
+```sh
+sudo systemctl stop httpd
+```
+
