@@ -123,3 +123,8 @@ Amazon Linux 2023では、mkpasswdではなく、mkpasswd-expectという名前�
 ```sh
 mkpasswd-expect -s 0
 ```
+
+Jupyterhub5.0.0では、以下の行がないと、Jupyterhubにログインできない。
+```python
+c.Authenticator.allow_all = True
+```
