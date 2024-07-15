@@ -8,6 +8,7 @@
 ## サーバのセットアップ
 
 * [AWSにJupyterHubをインストール](AWS_install_JupyterHub)
+  * [Amazon Linux 2023にJupyterHubをインストール](Amazon_linux_2023_install_JupyterHub)
 
 * [Pythonパッケージのインストール](installing_python_package)
 
