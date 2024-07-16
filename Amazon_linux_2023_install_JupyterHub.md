@@ -171,7 +171,9 @@ sudo cp private.key /opt/ssl/
 sudo jupyterhub --ip 0.0.0.0 -f /opt/jupyterhub/jupyterhub_config.py
 ```
 
-## Jupyterhubの日本語化
+## Jupterhubのカスタマイズ
+
+### Jupyterhubの日本語化
 
 ```bash
 sudo pip3.11 install jupyterlab-language-pack-ja-JP
@@ -181,10 +183,41 @@ jupyterHubを起動し、SettingsメニューのSettings Editorを選択して�
 reloadをするかダイアログボックスが現れるので、reloadする。
 
 
-## Jupyterhub起動時のnewsのポップを出さない。
+### Jupyterhub起動時のnewsのポップを出さない。
 
 jupyterHubを起動し、SettingsメニューのSettings Editorを選択して、notificationを選択する。
 「通知オフにする」にチェックを入れる。
+
+### 上記のカスタマイズを全ユーザに適用
+
+注：上記のGUIでの操作は不要
+
+```bash
+sudo mkdir /usr/local/share/jupyter/lab/settings
+```
+
+```bash
+sudo emacs /usr/local/share/jupyter/lab/settings/overrides.json
+```
+
+/usr/local/share/jupyter/lab/settings/overrides.jsonの内容
+```json
+{
+    "@jupyterlab/translation-extension:plugin" : {
+        "locale": "ja_JP",
+        "stringsPrefix": "!!",
+        "displayStringsPrefix": false
+    }
+}
+
+{
+    "@jupyterlab/apputils-extension:notification" : {
+        "checkForUpdates": false,
+        "doNotDisturbMode": true,
+        "fetchNews": "false"
+    }
+}
+```
 
 
 ## creater_user.pyに必要なコマンドのインストール
