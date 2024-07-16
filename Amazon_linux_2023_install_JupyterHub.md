@@ -184,7 +184,7 @@ reloadをするかダイアログボックスが現れるので、reloadする�
 ## Jupyterhub起動時のnewsのポップを出さない。
 
 jupyterHubを起動し、SettingsメニューのSettings Editorを選択して、notificationを選択する。
-通知オフにチェックを入れる。
+「通知オフにする」にチェックを入れる。
 
 
 ## creater_user.pyに必要なコマンドのインストール
