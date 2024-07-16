@@ -60,16 +60,22 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit_aer
 
 ユーザの操作を楽にするために、jupyterのカーネルで、python3.12.4のみを有効としたい。
 
-python3.11をjupyterのカーネルから外す。
+python3.11をjupyterのカーネルのリストから外す。
 ```bash
 sudo /usr/local/bin/jupyter kernelspec remove python3.11
 ```
 
+元々OSに入っていたpythonインタプリタpython3を、カーネルのリストから外す。
 ```bash
 sudo /usr/local/bin/jupyter kernelspec remove python3
 ```
 
-確認
+登録されているカーネルの一覧の表示：
+```bash
+sudo jupyter kernelspec list
+```
+
+指定したインタプリタを正しく指しているかを確認
 ```bash
 cat /usr/local/share/jupyter/kernels/python3.12.4/kernel.json
 ```
