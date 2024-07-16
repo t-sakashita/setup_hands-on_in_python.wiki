@@ -219,6 +219,8 @@ sudo emacs /usr/local/share/jupyter/lab/settings/overrides.json
 }
 ```
 
+参考：https://jupyterlab.readthedocs.io/en/stable/user/directories.html
+
 
 ## creater_user.pyに必要なコマンドのインストール
 
