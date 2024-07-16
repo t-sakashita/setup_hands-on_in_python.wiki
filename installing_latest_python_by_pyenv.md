@@ -55,7 +55,12 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit_aer
 
 ## 後始末
 
-python3.11をjupyterから外す。
+python3.11をjupyterのカーネルから外す。
 ```bash
 sudo jupyter kernelspec remove python3.11
+```
+
+
+```
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install jupyter
 ```
