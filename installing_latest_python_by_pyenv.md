@@ -61,6 +61,6 @@ sudo jupyter kernelspec remove python3.11
 ```
 
 
-```
+```bash
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install jupyter
 ```
