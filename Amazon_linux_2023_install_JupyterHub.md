@@ -225,3 +225,20 @@ jupyterhubを登録
 sudo systemctl enable jupyterhub.service
 sudo systemctl start jupyterhub.service
 ```
+
+### ログローテーション
+
+```bash
+sudo emacs /etc/logrotate.d/jupyterhub
+```
+
+/etc/logrotate.d/jupyterhubの内容
+```
+/var/log/jupyterhub/jupyterhub.log {
+  rotate 12
+  monthly
+  compress
+  missingok
+  notifempty
+}
+```
