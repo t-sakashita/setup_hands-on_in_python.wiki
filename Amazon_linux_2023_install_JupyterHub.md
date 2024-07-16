@@ -114,6 +114,22 @@ c.LabServerApp.notebook_starts_kernel = False```
 c.Authenticator.allow_all = True
 ```
 
+/opt/jupyterhub/add_user.pyの内容：
+```bash
+#!/bin/bash
+
+USERNAME="${1}"
+PASSWORD="password"
+# ユーザー追加、パスワード固定
+useradd -s /bin/bash -m ${USERNAME} && echo -e "${PASSWORD}\n${PASSWORD}" | passwd ${USERNAME}
+# jupyterグループに追加
+gpasswd -a ${USERNAME} jupyter
+
+mkdir /home/${USERNAME}/notebooks
+sudo chown -R ${USERNAME}:${USERNAME} /home/${USERNAME}
+```
+
+
 ## サーバ証明書
 
 
