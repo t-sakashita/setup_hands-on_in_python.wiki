@@ -46,14 +46,6 @@ npm install -g configurable-http-proxy
 sudo dnf install nodejs
 ```
 
-Jupyterlabの日本語
-```bash
-sudo pip3.11 install jupyterlab-language-pack-ja-JP
-```
-
-jupyterHubを起動し、SettingsメニューのSettings Editorを選択して、Languageを選択し、"locale"の項目に"ja_JP"と入力する。
-reloadをするかダイアログボックスが現れるので、reloadする。
-
 
 ## jupyter_adminの作成
 
@@ -179,8 +171,17 @@ sudo cp private.key /opt/ssl/
 sudo jupyterhub --ip 0.0.0.0 -f /opt/jupyterhub/jupyterhub_config.py
 ```
 
+## Jupyterhubの日本語化
 
-## インストール
+```bash
+sudo pip3.11 install jupyterlab-language-pack-ja-JP
+```
+
+jupyterHubを起動し、SettingsメニューのSettings Editorを選択して、Languageを選択し、"locale"の項目に"ja_JP"と入力する。
+reloadをするかダイアログボックスが現れるので、reloadする。
+
+
+## creater_user.pyに必要なコマンドのインストール
 
 ```bash
 sudo dnf install expect
