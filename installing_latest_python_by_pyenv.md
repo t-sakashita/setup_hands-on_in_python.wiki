@@ -55,6 +55,11 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit_aer
 ```
 パッケージは、/opt/kankyo/pyenv配下にインストールされる。
 
+機械学習のパッケージをインストール：
+```bash
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install scikit-learn
+```
+
 
 ## Juptyerhubのカーネルについての設定
 
