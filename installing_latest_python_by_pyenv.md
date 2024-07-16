@@ -34,7 +34,7 @@ sudo -E ./pyenv global 3.12.4
 
 python3.12.4をipykernelに登録する。（一度の実行で良い。全ユーザに適用される。）
 ```bash
-sudo python3 -m ipykernel install --name=python3.12.4 --display-name=python3.12.4
+sudo -E /opt/kankyo/pyenv/shims/python3.12 -m ipykernel install --name=python3.12.4 --display-name=python3.12.4
 ```
 
 ## Pythonパッケージのインストール
@@ -61,6 +61,8 @@ sudo jupyter kernelspec remove python3.11
 ```
 
 
+既に既存のバージョンのPythonでインストールした以下のパッケージを、最新のPythonでインストールする必要はあるか？
 ```bash
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install jupyter
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install ikernel
 ```
