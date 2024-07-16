@@ -51,6 +51,10 @@ Jupyterlabの日本語
 sudo pip3.11 install jupyterlab-language-pack-ja-JP
 ```
 
+jupyterHubを起動し、SettingsメニューのSettings Editorを選択して、Languageを選択し、"locale"の項目に"ja_JP"と入力する。
+reloadをするかダイアログボックスが現れるので、reloadする。
+
+
 ## jupyter_adminの作成
 
 ```bash
