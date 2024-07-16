@@ -28,3 +28,16 @@ sudo -E ./pyenv install 3.12.4
 sudo -E ./pyenv global 3.12.4
 ```
 
+pip自体のアップデート
+```bash
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install --upgrade pip
+```
+
+```bash
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install --upgrade pip
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit[visualization]
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit-ibm-runtime
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit_aer
+```
+パッケージは、/opt/kankyo/pyenv配下にインストールされる。
