@@ -7,6 +7,7 @@ pyenvが使うパッケージのインストール
 sudo yum install  gcc zlib-devel bzip2-devel readline-devel sqlite sqlite-devel openssl-devel tk-devel libffi-devel xz-devel
 ```
 
+
 ## 共通ディレクトリにpyenvをインストール
 
 ```bash
@@ -18,6 +19,9 @@ sudo make -C src
 ```
 注意：上記のconfigureは成功しても、何も表示されない。
 
+
+## Python3.12.4（最新版）のインストール
+
 ```bash
 export PYENV_ROOT=/opt/kankyo/pyenv
 ```
@@ -27,6 +31,13 @@ cd /opt/kankyo/pyenv/bin
 sudo -E ./pyenv install 3.12.4
 sudo -E ./pyenv global 3.12.4
 ```
+
+python3.12.4をipykernelに登録する。（一度の実行で良い。全ユーザに適用される。）
+```bash
+sudo python3 -m ipykernel install --name=python3.12.4 --display-name=python3.12.4
+```
+
+## Pythonパッケージのインストール
 
 pip自体のアップデート
 ```bash
