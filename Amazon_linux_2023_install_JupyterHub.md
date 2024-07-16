@@ -226,7 +226,11 @@ sudo systemctl enable jupyterhub.service
 sudo systemctl start jupyterhub.service
 ```
 
-### ログローテーション
+### ログローテーションの設定
+
+```bash
+sudo mkdir -p /var/log/jupyterhub
+```
 
 ```bash
 sudo emacs /etc/logrotate.d/jupyterhub
