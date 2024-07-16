@@ -145,6 +145,7 @@ sudo systemctl start httpd
 ブラウザで、http://xx.xx.xxx.xx を開く。
 テスページ"It works!"が表示された。
 
+ZeroSSLの"Verify Domain"の項目では、"HTTP File Upload"をチェックして選ぶ。（デフォルトのチェックはDNS (CNAME)から変更する。）
 ファイルをサーバに置く。
 ```sh
 sudo mkdir /var/www/html/.well-known
@@ -153,7 +154,7 @@ sudo cp yyyyyyyy.txt  /var/www/html/.well-known/pki-validation
 ```
 
 Webブラウザから、http://xx.xx.xx.xx/.well-known/pki-validation/yyyyyyyy.txt にアクセスできるかを確かめる。
-ZeroSSLのサイトで、"verify Domain"をクリックkする。
+ZeroSSLのサイトで、"verify Domain"をクリックする。
 
 使い終わったので、httpsを停止する。
 ```sh
