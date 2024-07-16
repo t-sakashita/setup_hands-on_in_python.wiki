@@ -52,3 +52,10 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit-ibm-runtime
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit_aer
 ```
 パッケージは、/opt/kankyo/pyenv配下にインストールされる。
+
+## 後始末
+
+python3.11をjupyterから外す。
+```bash
+sudo jupyter kernelspec remove python3.11
+```
