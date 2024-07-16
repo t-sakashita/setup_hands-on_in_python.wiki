@@ -207,10 +207,8 @@ sudo emacs /usr/local/share/jupyter/lab/settings/overrides.json
         "locale": "ja_JP",
         "stringsPrefix": "!!",
         "displayStringsPrefix": false
-    }
-}
+    },
 
-{
     "@jupyterlab/apputils-extension:notification" : {
         "checkForUpdates": false,
         "doNotDisturbMode": true,
