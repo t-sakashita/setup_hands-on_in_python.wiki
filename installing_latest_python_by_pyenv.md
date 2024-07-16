@@ -69,6 +69,28 @@ sudo /usr/local/bin/jupyter kernelspec remove python3.11
 sudo /usr/local/bin/jupyter kernelspec remove python3
 ```
 
+確認
+```bash
+cat /usr/local/share/jupyter/kernels/python3.12.4/kernel.json
+```
+表示
+```
+{
+ "argv": [
+ "/opt/kankyo/pyenv/versions/3.12.4/bin/python3.12",
+ "-Xfrozen_modules=off",
+ "-m",
+ "ipykernel_launcher",
+ "-f",
+ "{connection_file}"
+ ],
+ "display_name": "python3.12.4",
+ "language": "python",
+ "metadata": {
+ "debugger": true
+ }
+```
+
 
 ## 疑問
 
