@@ -68,6 +68,52 @@ sudo passwd jupyter_admin
 sudo mkdir /opt/jupyterhub
 ```
 
+/opt/jupyterhub/jupyterhub_config.pyの内容
+```python
+# Configuration file for jupyterhub.
+
+c = get_config()  #noqa
+
+# SSLは使わない
+#c.JupyterHub.confirm_no_ssl = True
+c.JupyterHub.base_url = '/'
+
+c.JupyterHub.ssl_cert = '/opt/ssl/certificate.crt'
+c.JupyterHub.ssl_key = '/opt/ssl/private.key'
+
+c.Authenticator.allow_all = True
+
+# 管理ユーザーの指定
+c.Authenticator.admin_users = {'jupyter_admin'}
+
+user_path = '/home/{username}/notebooks'
+c.Spawner.notebook_dir = user_path
+c.Spawner.default_url = 'lab'
+
+# JupyterHubの管理画面でユーザー作成時にLinuxユーザーも作成する
+c.LocalAuthenticator.create_system_users=True
+# ユーザー作成時に実行するスクリプトを指定
+c.LocalAuthenticator.add_user_cmd = ['/opt/jupyterhub/add_user.sh']
+
+# Spawnerを指定
+c.JupyterHub.spawner_class='sudospawner.SudoSpawner'
+c.SudoSpawner.sudospawner_path = '/usr/local/bin/sudospawner'
+
+# 自動終了設定
+c.NotebookApp.shutdown_no_activity_timeout = 30 * 24 * 60 * 60
+c.MappingKernelManager.cull_idle_timeout = 3 * 24 * 60 * 60
+
+c.Spawner.args = ["--KernelSpecManager.ensure_native_kernel=False"]
+c.MultiKernelManager.default_kernel_name = 'python3.12.4'
+c.KernelSpecManager.whitelist = {'python3.12.4'}
+c.LabServerApp.notebook_starts_kernel = False```
+```
+
+注：Jupyterhub5.0.0では、以下の行がないと、Jupyterhubにログインできない。
+```python
+c.Authenticator.allow_all = True
+```
+
 ## サーバ証明書
 
 
@@ -124,10 +170,6 @@ Amazon Linux 2023では、mkpasswdではなく、mkpasswd-expectという名前�
 mkpasswd-expect -s 0
 ```
 
-Jupyterhub5.0.0では、以下の行がないと、Jupyterhubにログインできない。
-```python
-c.Authenticator.allow_all = True
-```
 
 ## 自動立ち上げ
 
