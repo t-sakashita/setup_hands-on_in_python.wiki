@@ -53,13 +53,22 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit_aer
 ```
 パッケージは、/opt/kankyo/pyenv配下にインストールされる。
 
-## 後始末
+
+## Juptyerhubのカーネルについての設定
+
+ユーザの操作を楽にするために、jupyterのカーネルで、python3.12.4のみを有効としたい。
 
 python3.11をjupyterのカーネルから外す。
 ```bash
-sudo jupyter kernelspec remove python3.11
+sudo /usr/local/bin/jupyter kernelspec remove python3.11
 ```
 
+```bash
+sudo /usr/local/bin/jupyter kernelspec remove python3
+```
+
+
+## 疑問
 
 既に既存のバージョンのPythonでインストールした以下のパッケージを、最新のPythonでインストールする必要はあるか？
 ```bash
