@@ -36,6 +36,8 @@ python3.12.4をipykernelに登録する。（一度の実行で良い。全ユ�
 ```bash
 sudo -E /opt/kankyo/pyenv/shims/python3.12 -m ipykernel install --name=python3.12.4 --display-name=python3.12.4
 ```
+注：　ipykernelを呼び出したPythonインタプリタ/opt/kankyo/pyenv/shims/python3.12が登録されるようだ。
+
 
 ## Pythonパッケージのインストール
 
