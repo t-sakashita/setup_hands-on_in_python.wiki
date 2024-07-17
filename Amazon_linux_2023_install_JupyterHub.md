@@ -84,6 +84,9 @@ c.JupyterHub.base_url = '/'
 
 c.JupyterHub.ssl_cert = '/opt/ssl/certificate.crt'
 c.JupyterHub.ssl_key = '/opt/ssl/private.key'
+c.JupyterHub.port = 443
+
+c.ConfigurableHTTPProxy.command = ['configurable-http-proxy', '--redirect-port', '80']
 
 c.Authenticator.allow_all = True
 
