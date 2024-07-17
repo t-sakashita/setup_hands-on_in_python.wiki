@@ -188,6 +188,14 @@ reloadをするかダイアログボックスが現れるので、reloadする�
 jupyterHubを起動し、SettingsメニューのSettings Editorを選択して、notificationを選択する。
 「通知オフにする」にチェックを入れる。
 
+
+### Jupyterhubで、右クリックでフォルダを圧縮ファイルにしてダウンロード
+
+```bash
+sudo pip3.11 install jupyter-archive
+```
+
+
 ### 上記のカスタマイズを全ユーザに適用
 
 注：上記のGUIでの操作は不要
