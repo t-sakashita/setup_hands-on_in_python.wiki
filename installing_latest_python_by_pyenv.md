@@ -14,6 +14,7 @@ sudo dnf install  gcc zlib-devel bzip2-devel readline-devel sqlite sqlite-devel 
 sudo mkdir /opt/kankyo
 cd /opt/kankyo
 sudo git clone https://github.com/pyenv/pyenv.git
+cd pyenv
 sudo src/configure
 sudo make -C src
 ```
