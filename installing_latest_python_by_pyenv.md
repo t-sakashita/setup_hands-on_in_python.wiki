@@ -33,13 +33,6 @@ sudo -E ./pyenv install 3.12.4
 sudo -E ./pyenv global 3.12.4
 ```
 
-python3.12.4をipykernelに登録する。（一度の実行で良い。全ユーザに適用される。）
-```bash
-sudo -E /opt/kankyo/pyenv/shims/python3.12 -m ipykernel install --name=python3.12.4 --display-name=python3.12.4
-```
-注：　ipykernelを呼び出したPythonインタプリタ/opt/kankyo/pyenv/shims/python3.12が登録されるようだ。
-
-
 ## Pythonパッケージのインストール
 
 pip自体のアップデート
@@ -65,6 +58,19 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install scikit-learn
 ```
 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
 ```
+
+
+## python3.12.4をipykernelに登録
+
+```bash
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install ipykernel
+```
+
+python3.12.4をipykernelに登録する。（一度の実行で良い。全ユーザに適用される。）
+```bash
+sudo -E /opt/kankyo/pyenv/shims/python3.12 -m ipykernel install --name=python3.12.4 --display-name=python3.12.4
+```
+注：　ipykernelを呼び出したPythonインタプリタ/opt/kankyo/pyenv/shims/python3.12が登録されるようだ。
 
 
 ## Juptyerhubのカーネルについての設定
@@ -114,5 +120,4 @@ cat /usr/local/share/jupyter/kernels/python3.12.4/kernel.json
 既に既存のバージョンのPythonでインストールした以下のパッケージを、最新のPythonでインストールする必要はあるか？
 ```bash
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install jupyter
-sudo -E /opt/kankyo/pyenv/shims/pip3.12 install ipykernel
 ```
