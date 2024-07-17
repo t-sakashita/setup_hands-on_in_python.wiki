@@ -60,6 +60,11 @@ sudo useradd jupyter_admin
 sudo passwd jupyter_admin
 ```
 
+```bash
+sudo mkdir /home/jupyter_admin/notebooks
+sudo chown jupyter_admin:jupyter_admin /home/jupyter_admin/notebooks
+```
+
 
 ## 設定ファイルの用意
 
