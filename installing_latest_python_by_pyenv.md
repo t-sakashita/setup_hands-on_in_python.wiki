@@ -47,7 +47,6 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install --upgrade pip
 ```
 
 ```bash
-sudo -E /opt/kankyo/pyenv/shims/pip3.12 install --upgrade pip
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit[visualization]
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit-ibm-runtime
