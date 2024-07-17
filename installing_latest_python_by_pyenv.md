@@ -114,19 +114,20 @@ cat /usr/local/share/jupyter/kernels/python3.12.4/kernel.json
  }
 ```
 
+## ユーザにローカルな環境変数の設定
+
+Jupyterhubの最初に表示される画面において、「その他」にある「ターミナル」上で、ユーザにログインした場合と同じターミナルが現れる。
+このターミナルで、python3.12.4を使うには、以下のユーザローカルな環境変数の設定は要る。
+```bash
+export PYENV_ROOT=/opt/kankyo/pyenv
+export PATH="$PYENV_ROOT/bin:$PATH"
+export PATH="/opt/kankyo/pyenv/shims:${PATH}"
+```
+
 
 ## 疑問
 
 既に既存のバージョンのPythonでインストールした以下のパッケージを、最新のPythonでインストールする必要はあるか？
 ```bash
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install jupyter
-```
-
-## その２
-
-ユーザローカルな環境変数の設定は要る？
-```bash
-export PYENV_ROOT=/opt/kankyo/pyenv
-export PATH="$PYENV_ROOT/bin:$PATH"
-export PATH="/opt/kankyo/pyenv/shims:${PATH}"
 ```
