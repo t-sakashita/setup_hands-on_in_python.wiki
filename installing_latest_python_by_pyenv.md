@@ -60,6 +60,11 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit-nature
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install scikit-learn
 ```
 
+`--root-user-action=ignore`を付ければ、警告は出なくなる。
+```
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable.It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+```
+
 
 ## Juptyerhubのカーネルについての設定
 
