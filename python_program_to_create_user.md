@@ -22,7 +22,7 @@ import subprocess
 
 
 def make_password():
-    proc = subprocess.run(["mkpasswd -s 0"], capture_output=True, shell=True, check=True)#, text=True)
+    proc = subprocess.run(["mkpasswd-expect -s 0"], capture_output=True, shell=True, check=True)#, text=True)
     ##print("Out=", proc.stdout.decode())
     ##print("Error=", proc.stderr)
     ##print("args=", proc.args)
@@ -33,10 +33,12 @@ def make_password():
 def add_user(username : str):
     command_str = f'sudo useradd -s /bin/bash -m {username}'
     #print("command_str=", command_str)
-    proc = subprocess.run([command_str], capture_output=True, shell=True, check=True)#, text=True)                                           
+    proc = subprocess.run([command_str], capture_output=True, shell=True, check=True)#, text=True)
+
     #print("Out=", proc.stdout.decode())
     #print("Error=", proc.stderr.decode())
     #print("args=", proc.args)
+
 
 def make_directory(username : str, dir_name : str):
     dir_name = f"/home/{username}/{dir_name}"
@@ -57,7 +59,7 @@ def set_password(username : str, password : str):
 
 def register_ipykernel(username : str, password : str):
     input_text = f'{password}\n'.encode('ascii', 'replace')
-    sub_command = "python3 -m ipykernel install --user --name=python3.12.4 --display-name=python3.12.4"
+    sub_command = "python -m ipykernel install --user --name=python3.12.4 --display-name=python3.12.4"
     command_str = f"""sudo -S -u {username} sh -c '{sub_command}' """
     proc = subprocess.run([command_str], capture_output=True, shell=True, input = input_text, check=True)
     if proc.stdout.decode():  print("Out=", proc.stdout.decode())
@@ -79,7 +81,7 @@ def create_user(username : str):
     make_directory(username, "notebooks")
     append_bashrc(username)
     set_password(username, password)
-    register_ipykernel(username, password)
+    ##register_ipykernel(username, password)
 
     return password
 
