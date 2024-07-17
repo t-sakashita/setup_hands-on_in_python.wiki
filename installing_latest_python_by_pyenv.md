@@ -116,7 +116,7 @@ cat /usr/local/share/jupyter/kernels/python3.12.4/kernel.json
 
 ## ユーザにローカルな環境変数の設定
 
-Jupyterhubの最初に表示される画面において、「その他」にある「ターミナル」上で、ユーザにログインした場合と同じターミナルが現れる。
+Jupyterhubの最初に表示される画面において、「その他」にある「ターミナル」上で、sshでログインした場合と同じターミナルが現れる。
 このターミナルで、python3.12.4を使うには、以下のユーザローカルな環境変数の設定は要る。
 ```bash
 export PYENV_ROOT=/opt/kankyo/pyenv
