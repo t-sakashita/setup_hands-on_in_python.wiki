@@ -292,6 +292,13 @@ sudo systemctl enable jupyterhub.service
 sudo systemctl start jupyterhub.service
 ```
 
+
+## httpからhttpsへの転送
+
+AWSのロードバランサを用いて、80を443に転送する。
+参考：https://note.com/nayutatech/n/nac7604a2b49c
+
+
 ### ログローテーションの設定
 
 ```bash
