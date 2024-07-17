@@ -228,8 +228,9 @@ sudo pip3.11 install jupyter-archive
 ```
 設定は特に不要。（つまり、Settingsメニューでの設定やjsonファイルの書き換え等は不要。）
 
-右クリックメニューから
-「現在のフォルダーをアーカイブとして保存」
+Jupyterhub（Webブラウザー上）の左側にあるファイルエクスプローラーにおいて、右クリックメニューから以下のメニューが現れることを確認：
+* 「現在のフォルダーをアーカイブとして保存」
+* 「アーカイブとして保存」
 
 参考：https://github.com/jupyterlab-contrib/jupyter-archive?tab=readme-ov-file
 
