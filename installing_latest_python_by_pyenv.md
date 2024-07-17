@@ -4,7 +4,7 @@
 
 pyenvが使うパッケージのインストール
 ```bash
-sudo yum install  gcc zlib-devel bzip2-devel readline-devel sqlite sqlite-devel openssl-devel tk-devel libffi-devel xz-devel
+sudo dnf install  gcc zlib-devel bzip2-devel readline-devel sqlite sqlite-devel openssl-devel tk-devel libffi-devel xz-devel
 ```
 
 
