@@ -82,6 +82,7 @@ c = get_config()  #noqa
 #c.JupyterHub.confirm_no_ssl = True
 c.JupyterHub.base_url = '/'
 
+c.JupyterHub.hub_ip = '0.0.0.0'
 c.JupyterHub.ssl_cert = '/opt/ssl/certificate.crt'
 c.JupyterHub.ssl_key = '/opt/ssl/private.key'
 c.JupyterHub.port = 443
