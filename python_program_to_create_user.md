@@ -108,6 +108,11 @@ if __name__ == '__main__':
         create_user_with_recording_in_file(username)
 ```
 
+使い方：　引数はアカウント名
+```python
+python create_users.py sakashita
+```
+
 
 ## 複数のアカウントを作成
 
@@ -204,4 +209,9 @@ if __name__ == '__main__':
         for i in range(1, n+1):
             username = sys.argv[1] + str(i)
             create_user_with_recording_in_file(username)
+```
+
+使い方
+```python
+python create_users.py k 5
 ```
