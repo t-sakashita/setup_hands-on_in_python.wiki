@@ -226,7 +226,10 @@ sudo emacs /usr/local/share/jupyter/lab/settings/overrides.json
 ```bash
 sudo pip3.11 install jupyter-archive
 ```
-これだけで良い。（Settingsメニューでの設定やjsonファイルの書き換え等は不要。）
+設定は特に不要。（つまり、Settingsメニューでの設定やjsonファイルの書き換え等は不要。）
+
+右クリックメニューから
+「現在のフォルダーをアーカイブとして保存」
 
 参考：https://github.com/jupyterlab-contrib/jupyter-archive?tab=readme-ov-file
 
