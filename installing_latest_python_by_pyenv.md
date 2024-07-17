@@ -52,6 +52,7 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit[visualization]
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit-ibm-runtime
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit_aer
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit-nature
 ```
 パッケージは、/opt/kankyo/pyenv配下にインストールされる。
 
