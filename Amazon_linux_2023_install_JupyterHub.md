@@ -195,6 +195,8 @@ jupyterHubを起動し、SettingsメニューのSettings Editorを選択して�
 sudo pip3.11 install jupyter-archive
 ```
 
+参考：https://github.com/jupyterlab-contrib/jupyter-archive?tab=readme-ov-file
+
 
 ### 上記のカスタマイズを全ユーザに適用
 
@@ -226,7 +228,6 @@ sudo emacs /usr/local/share/jupyter/lab/settings/overrides.json
 ```
 
 参考：https://jupyterlab.readthedocs.io/en/stable/user/directories.html
-https://github.com/jupyterlab-contrib/jupyter-archive?tab=readme-ov-file
 
 
 ## creater_user.pyに必要なコマンドのインストール
