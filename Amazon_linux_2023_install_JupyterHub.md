@@ -30,6 +30,10 @@ sudo pip3.11 install jupyterhub jupyterlab notebook sudospawner
 ```
 
 ```bash
+sudo dnf install nodejs
+```
+
+```bash
 sudo dnf install git
 ```
 
@@ -40,10 +44,6 @@ source ~/.nvm/nvm.sh
 nvm install 14.19.3
 nvm use v14.19.3
 npm install -g configurable-http-proxy
-```
-
-```bash
-sudo dnf install nodejs
 ```
 
 
