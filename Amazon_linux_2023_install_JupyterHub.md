@@ -46,7 +46,7 @@ git clone https://github.com/creationix/nvm.git ~/.nvm
 source ~/.nvm/nvm.sh
 nvm install 14.19.3
 nvm use v14.19.3
-npm install -g configurable-http-proxy
+sudo npm install -g configurable-http-proxy
 ```
 
 
