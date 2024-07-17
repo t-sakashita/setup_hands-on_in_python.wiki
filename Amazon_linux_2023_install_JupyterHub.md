@@ -105,7 +105,7 @@ c.MappingKernelManager.cull_idle_timeout = 3 * 24 * 60 * 60
 c.Spawner.args = ["--KernelSpecManager.ensure_native_kernel=False"]
 c.MultiKernelManager.default_kernel_name = 'python3.12.4'
 c.KernelSpecManager.whitelist = {'python3.12.4'}
-c.LabServerApp.notebook_starts_kernel = False```
+c.LabServerApp.notebook_starts_kernel = False
 ```
 
 注：Jupyterhub5.0.0では、以下の行がないと、Jupyterhubにログインできない。
