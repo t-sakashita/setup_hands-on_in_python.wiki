@@ -194,6 +194,8 @@ jupyterHubを起動し、SettingsメニューのSettings Editorを選択して�
 ```bash
 sudo pip3.11 install jupyter-archive
 ```
+これだけで良い。（Settingsメニューでの設定やjsonファイルの書き換え等は不要。）
+
 
 参考：https://github.com/jupyterlab-contrib/jupyter-archive?tab=readme-ov-file
 
