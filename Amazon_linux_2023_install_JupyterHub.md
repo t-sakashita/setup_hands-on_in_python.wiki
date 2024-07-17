@@ -121,6 +121,12 @@ c.LabServerApp.notebook_starts_kernel = False
 c.Authenticator.allow_all = True
 ```
 
+注：以下は、http:をhttps:に転送する。
+```python
+c.ConfigurableHTTPProxy.command = ['configurable-http-proxy', '--redirect-port', '80']
+```
+
+
 /opt/jupyterhub/add_user.pyの内容：
 ```bash
 #!/bin/bash
