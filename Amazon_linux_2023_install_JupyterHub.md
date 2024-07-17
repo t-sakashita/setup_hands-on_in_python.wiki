@@ -50,7 +50,7 @@ sudo npm install -g configurable-http-proxy
 ```
 
 
-## jupyter_adminの作成
+## jupyter_adminアカウントの作成
 
 ```bash
 sudo useradd jupyter_admin
