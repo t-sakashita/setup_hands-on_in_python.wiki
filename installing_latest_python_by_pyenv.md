@@ -121,3 +121,12 @@ cat /usr/local/share/jupyter/kernels/python3.12.4/kernel.json
 ```bash
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install jupyter
 ```
+
+## その２
+
+ユーザローカルな環境変数の設定は要る？
+```bash
+export PYENV_ROOT=/opt/kankyo/pyenv
+export PATH="$PYENV_ROOT/bin:$PATH"
+export PATH="/opt/kankyo/pyenv/shims:${PATH}"
+```
