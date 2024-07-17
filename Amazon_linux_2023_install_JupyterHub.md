@@ -33,6 +33,9 @@ sudo pip3.11 install jupyterhub jupyterlab notebook sudospawner
 sudo dnf install nodejs
 ```
 
+
+### configurable-http-proxyのインストール
+
 ```bash
 sudo dnf install git
 ```
