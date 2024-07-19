@@ -9,8 +9,10 @@ pip-24.1.2にアップグレードされた。
 
 ```bash
 pip install qiskit
+pip install qiskit[visualization]
 ```
+
 
 インストールされたバージョン
 * qiskit-1.1.1
-* 
+* qiskit[visualization]
