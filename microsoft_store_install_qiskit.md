@@ -5,6 +5,7 @@ Power Shellにて
 ```bash
 pip install --upgrade pip
 ```
+pip-24.1.2にアップグレードされた。
 
 ```bash
 pip install qiskit
