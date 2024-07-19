@@ -3,6 +3,7 @@
 ## PCへのインストール
 
 * [WSL2でqiskitをインストール](wsl2_install_qiskit)
+* [Microsoft StoreでインストールしたPython環境においてqiskitをインストール](microsoft_store_install_qiskit)
 
 
 ## サーバのセットアップ
