@@ -15,4 +15,7 @@ pip install qiskit[visualization]
 
 インストールされたバージョン
 * qiskit-1.1.1
-* qiskit[visualization]
+* qiskit[visualization] 1.1.1
+* qiskit-ibm-runtime
+* qiskit_aer
+* qiskit-nature
