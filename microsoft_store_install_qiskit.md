@@ -7,5 +7,6 @@ pip install --upgrade pip
 ```
 
 ```bash
+pip install qiskit
 ```
 
