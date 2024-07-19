@@ -23,4 +23,5 @@ pip install qiskit-nature
 * qiskit-ibm-runtime 0.25.0
 * qiskit_aer 2.0.0
 * qiskit-nature 0.7.2
+* scikit_learn 1.5.1
 
