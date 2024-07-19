@@ -17,5 +17,5 @@ pip install qiskit[visualization]
 * qiskit-1.1.1
 * qiskit[visualization] 1.1.1
 * qiskit-ibm-runtime 0.25.0
-* qiskit_aer
+* qiskit_aer 2.0.0
 * qiskit-nature
