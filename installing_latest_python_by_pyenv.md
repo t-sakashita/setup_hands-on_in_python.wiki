@@ -47,6 +47,7 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit-ibm-runtime
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit_aer
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit-nature
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install graphviz
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install --prefer-binary pyscf
 ```
 パッケージは、/opt/kankyo/pyenv配下にインストールされる。
 
