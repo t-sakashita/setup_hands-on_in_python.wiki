@@ -10,7 +10,6 @@ pip-24.1.2にアップグレードされた。
 ```bash
 pip install qiskit
 pip install qiskit[visualization]
-pip install qiskit[visualization]
 pip install qiskit-ibm-runtime
 pip install qiskit_aer
 pip install qiskit-nature
