@@ -47,6 +47,10 @@ source .venv/bin/activate
 pip install qiskit
 pip install qiskit[visualization]
 pip install qiskit-ibm-runtime
+pip install qiskit_aer
+pip install qiskit-nature
+pip install graphviz
+pip install pyscf
 ```
 
 ```sh
