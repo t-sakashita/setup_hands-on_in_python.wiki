@@ -99,6 +99,19 @@ WSL2でUbuntuを既に使用している方も、それまで用いていた環�
 事前に説明スライドを配布して、可能な方にはインストールをしてもらっておく。
 
 
+## Visual Studio Codeのインストール
+
+カーネルを使えるようにするには、jupyterのインストールが必要。
+```bash
+pip install jupyter
+```
+
+Visual Studio Codeのインストールは、Windows側で行う。
+Linux側で`code`コマンドを実行した時に自動的にサーバプログラムがインスールされる。
+
+Visual Studio Codeでは、Python extensionをインストールする。
+
+
 ## そのほかの検討事項
 
 Jupyterにおいて、指定（意図）したPythonカーネルが使われているかを調べる。
