@@ -13,6 +13,11 @@ pipのインストール
 sudo apt install python3-pip
 ```
 
+pipを最新版にアップグレード
+```sh
+pip install --upgrade pip
+```
+
 
 ## Python仮想環境の作成
 
