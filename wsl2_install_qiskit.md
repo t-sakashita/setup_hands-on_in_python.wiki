@@ -110,6 +110,8 @@ WSL2でUbuntuを既に使用している方も、それまで用いていた環�
 
 ## Visual Studio Codeのインストール
 
+Microsoft Storeよりインストール
+
 カーネルを使えるようにするには、jupyterのインストールが必要。
 ```bash
 pip install jupyter
