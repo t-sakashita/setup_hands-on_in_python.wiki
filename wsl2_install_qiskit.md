@@ -6,8 +6,8 @@
 sudo apt update
 sudo apt upgrade
 ```
-上記コマンドにより、（デフォルトでインストール済の）Python3も最新版にアップデートされる。
 
+Python3はデフォルトで、インストールされていないため、インストールが必要。
 pipのインストール
 ```sh
 sudo apt install python3-pip
