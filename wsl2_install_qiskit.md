@@ -115,7 +115,9 @@ Microsoft Storeよりインストール
 カーネルを使えるようにするには、jupyterのインストールが必要。
 ```bash
 pip install jupyter
+pip install ipykernel
 ```
+（Visual Studio Codeの時の初回利用時にもインストールできる。）
 
 Visual Studio Codeのインストールは、Windows側で行う。
 Linux側で`code`コマンドを実行した時に自動的にサーバプログラムがインスールされる。
