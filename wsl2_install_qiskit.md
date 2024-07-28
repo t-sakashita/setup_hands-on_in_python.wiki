@@ -124,9 +124,9 @@ Visual Studio Codeでは、Python extensionをインストールする。
 
 ## WSL2のUbuntuからのフォルダの開き方
 
-以下を実行する。
+以下を実行して、カレントディレクトリをファイルエクスプローラで表示する。
 ```sh
-explorer.exe
+explorer.exe .
 ```
 
 ## そのほかの検討事項
