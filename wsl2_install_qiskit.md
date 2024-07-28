@@ -122,6 +122,12 @@ Linux側で`code`コマンドを実行した時に自動的にサーバプログ
 
 Visual Studio Codeでは、Python extensionをインストールする。
 
+## WSL2のUbuntuからのフォルダの開き方
+
+以下を実行する。
+```sh
+explorer.exe
+```
 
 ## そのほかの検討事項
 
