@@ -124,12 +124,16 @@ Linux側で`code`コマンドを実行した時に自動的にサーバプログ
 
 Visual Studio Codeでは、Python extensionをインストールする。
 
+カーネルは、.venv (Python 3.12.3)を選択する。
+
+
 ## WSL2のUbuntuからのフォルダの開き方
 
 以下を実行して、カレントディレクトリをファイルエクスプローラで表示する。
 ```sh
 explorer.exe .
 ```
+
 
 ## そのほかの検討事項
 
