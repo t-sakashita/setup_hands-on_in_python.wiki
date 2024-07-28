@@ -121,6 +121,9 @@ pip install ipykernel
 
 Visual Studio Codeのインストールは、Windows側で行う。
 Linux側で`code`コマンドを実行した時に自動的にサーバプログラムがインスールされる。
+```sh
+code .
+```
 
 Visual Studio Codeでは、Python extensionをインストールする。
 
