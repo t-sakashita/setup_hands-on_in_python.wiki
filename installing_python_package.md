@@ -11,3 +11,8 @@ pip install qiskit[visualization]
 pip install qiskit-ibm-runtime
 pip install qiskit_aer
 ```
+
+グラフライブラリのインストール
+```sh
+sudo port install graphviz
+```
