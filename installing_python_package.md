@@ -13,6 +13,12 @@ pip install qiskit_aer
 ```
 
 グラフライブラリのインストール
+MacPorts
 ```sh
 sudo port install graphviz
+```
+
+Linux
+```sh
+sudo dnf install graphviz
 ```
