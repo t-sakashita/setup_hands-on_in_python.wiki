@@ -58,3 +58,8 @@ if __name__ == '__main__':
     dir_name = sys.argv[2]
     copy_file(username, dir_name)
 ```
+
+使用法：
+```bash
+python ~/copy_dir.py sakashita day1
+```
