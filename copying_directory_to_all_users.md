@@ -30,3 +30,31 @@ if __name__ == '__main__':
     copy_file(username, file_name, dir_name)
 ```
 
+
+## ディレクトリごとコピー
+
+copy_dir.py
+```python
+import subprocess
+
+
+def copy_file(username : str, dir_name : str):
+    dist_path = f"/home/{username}/notebooks/{dir_name}"
+
+    proc = subprocess.run([f"sudo cp -r {dir_name} {dist_path}"], capture_output=True, shell=True, check=True)#, text=True)
+    print("Out=", proc.stdout.decode())
+    print("Error=", proc.stderr)
+    ##print("args=", proc.args)
+    proc = subprocess.run([f"sudo chown -R {username}:{username} {dist_path}"], capture_output=True, shell=True, check=True)
+    print("Out=", proc.stdout.decode())
+    print("Error=", proc.stderr)
+    ##print("args=", proc.args)
+
+
+if __name__ == '__main__':
+    import sys
+
+    username = sys.argv[1]
+    dir_name = sys.argv[2]
+    copy_file(username, dir_name)
+```
