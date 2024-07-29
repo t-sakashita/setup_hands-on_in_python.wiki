@@ -48,6 +48,7 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit_aer
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit-nature
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install graphviz
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install --prefer-binary pyscf
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install python-sat
 ```
 パッケージは、/opt/kankyo/pyenv配下にインストールされる。
 
