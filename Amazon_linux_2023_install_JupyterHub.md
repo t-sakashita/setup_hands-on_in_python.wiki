@@ -49,6 +49,7 @@ nvm use v14.19.3
 sudo npm install -g configurable-http-proxy
 ```
 
+参考：https://github.com/jupyterhub/configurable-http-proxy
 
 ## jupyter_adminアカウントの作成
 
