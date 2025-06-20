@@ -36,6 +36,9 @@ sudo -E ./pyenv install 3.12.4
 sudo -E ./pyenv global 3.12.4
 ```
 
+2025年6月20日：python3.12.11をインストールした。
+
+
 ## Pythonパッケージのインストール
 
 pip自体のアップデート
