@@ -14,11 +14,14 @@ sudo dnf install  gcc zlib-devel bzip2-devel readline-devel sqlite sqlite-devel 
 sudo mkdir /opt/kankyo
 cd /opt/kankyo
 sudo git clone https://github.com/pyenv/pyenv.git
+sudo git checkout v2.6.3
 cd pyenv
 sudo src/configure
 sudo make -C src
 ```
-注意：上記のconfigureは成功しても、何も表示されない。
+注意：
+* masterブランチは開発中のコードかもしれないので、最新のtagにcheckoutする。上記ではv2.6.3を用いている。
+* 上記のconfigureは成功しても、何も表示されない。
 
 
 ## Python3.12.4（最新版）のインストール
