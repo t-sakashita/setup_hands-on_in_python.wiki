@@ -217,7 +217,7 @@ jupyterHubを起動し、SettingsメニューのSettings Editorを選択して�
 
 ### 上記のカスタマイズを全ユーザに適用
 
-注：上記のGUIでの操作は不要
+注：上記のGUIでの操作の代わりに、以下ではコマンドで設定する。
 
 ```bash
 sudo mkdir /usr/local/share/jupyter/lab/settings
