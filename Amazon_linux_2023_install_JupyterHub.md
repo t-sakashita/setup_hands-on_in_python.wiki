@@ -157,8 +157,12 @@ sudo dnf install httpd
 sudo systemctl start httpd
 ```
 
-ブラウザで、http://xx.xx.xxx.xx を開く。
-テスページ"It works!"が表示された。
+ブラウザで、http://xx.xx.xxx.xx を開けるかを確認する。
+（ポート80の開放が必要。AWSのセキュリティで設定できる）
+テスページ"It works!"が表示されれば成功。
+
+
+「ドメイン」にパブリックIPv4アドレスを入力する。
 
 ZeroSSLの"Verify Domain"の項目では、"HTTP File Upload"をチェックして選ぶ。（デフォルトのチェックはDNS (CNAME)から変更する。）
 ファイルをサーバに置く。
