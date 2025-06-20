@@ -49,6 +49,11 @@ pip自体のアップデート
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install --upgrade pip
 ```
 
+2025年6月20日の変更点：
+```bash
+sudo /root/.pyenv/versions/3.12.11/bin/pip3.12 install --upgrade pip
+```
+
 ```bash
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit[visualization]
