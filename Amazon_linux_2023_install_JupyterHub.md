@@ -118,7 +118,7 @@ c.KernelSpecManager.whitelist = {'python3.12.4'}
 c.LabServerApp.notebook_starts_kernel = False
 ```
 
-注：Jupyterhub5.0.0では、以下の行がないと、Jupyterhubにログインできない。
+注：Jupyterhub3.5.0では、以下の行がないと、Jupyterhubにログインできない。
 ```python
 c.Authenticator.allow_all = True
 ```
