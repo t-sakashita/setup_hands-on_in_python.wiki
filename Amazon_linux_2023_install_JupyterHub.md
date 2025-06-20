@@ -176,6 +176,9 @@ ZeroSSLのサイトで、"verify Domain"をクリックする。
 sudo systemctl stop httpd
 ```
 
+"Download Certificate"をクリックすると、zipファイルがダウンロードされる。
+このzipファイルを解凍する。
+
 サーバ証明書のファイルをコピー
 ```sh
 sudo mkdir /opt/ssl
