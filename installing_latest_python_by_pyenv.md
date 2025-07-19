@@ -1,5 +1,11 @@
 # pyenvによる最新版Pythonのインストール
 
+## 参考
+
+Pythonの各メジャーバージョンに対するマイナーバージョンを確認：
+https://www.python.org/downloads/
+
+
 ## 準備
 
 pyenvが使うパッケージのインストール
