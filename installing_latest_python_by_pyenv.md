@@ -92,14 +92,14 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install ipykernel
 
 python3.12.4をipykernelに登録する。（一度の実行で良い。全ユーザに適用される。）
 ```bash
-sudo -E /opt/kankyo/pyenv/shims/python3.12 -m ipykernel install --name=python3.12.4 --display-name=python3.12.4
+sudo -E /opt/kankyo/pyenv/shims/python3.12 -m ipykernel install --name=python3.12.11 --display-name=python3.12.11
 ```
 注：　ipykernelを呼び出したPythonインタプリタ/opt/kankyo/pyenv/shims/python3.12が登録されるようだ。
 
 
 ## Juptyerhubのカーネルについての設定
 
-ユーザがファイルを開くたびにカーネルを選択する手間を省くために、jupyterのカーネルで、python3.12.4のみを有効としたい。
+ユーザがファイルを開くたびにカーネルを選択する手間を省くために、jupyterのカーネルで、python3.12.11のみを有効としたい。
 
 python3.11をjupyterのカーネルのリストから外す。
 ```bash
@@ -118,20 +118,20 @@ sudo jupyter kernelspec list
 
 指定したインタプリタを正しく指しているかを確認
 ```bash
-cat /usr/local/share/jupyter/kernels/python3.12.4/kernel.json
+cat /usr/local/share/jupyter/kernels/python3.12.11/kernel.json
 ```
 表示
 ```
 {
  "argv": [
- "/opt/kankyo/pyenv/versions/3.12.4/bin/python3.12",
+ "/opt/kankyo/pyenv/versions/3.12.11/bin/python3.12",
  "-Xfrozen_modules=off",
  "-m",
  "ipykernel_launcher",
  "-f",
  "{connection_file}"
  ],
- "display_name": "python3.12.4",
+ "display_name": "python3.12.11",
  "language": "python",
  "metadata": {
  "debugger": true
@@ -141,7 +141,7 @@ cat /usr/local/share/jupyter/kernels/python3.12.4/kernel.json
 ## ユーザにローカルな環境変数の設定
 
 Jupyterhubの最初に表示される画面において、「その他」にある「ターミナル」上で、sshでログインした場合と同じターミナルが現れる。
-このターミナルで、python3.12.4を使うには、以下のユーザローカルな環境変数の設定は要る。
+このターミナルで、python3.12.11を使うには、以下のユーザローカルな環境変数の設定は要る。
 ```bash
 export PYENV_ROOT=/opt/kankyo/pyenv
 export PATH="$PYENV_ROOT/bin:$PATH"
