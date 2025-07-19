@@ -20,7 +20,7 @@ sudo src/configure
 sudo make -C src
 ```
 注意：
-* masterブランチは開発中のコードかもしれないので、最新のtagにcheckoutする。上記ではv2.6.3を用いている。
+* masterブランチは開発中のコードかもしれないので、最新のtagにcheckoutする。上記ではv2.6.4を用いている。
 * 上記のconfigureは成功しても、何も表示されない。
 
 
