@@ -99,7 +99,7 @@ sudo -E /opt/kankyo/pyenv/shims/python3.12 -m ipykernel install --name=python3.1
 
 ## Juptyerhubのカーネルについての設定
 
-ユーザの操作を楽にするために、jupyterのカーネルで、python3.12.4のみを有効としたい。
+ユーザがファイルを開くたびにカーネルを選択する手間を省くために、jupyterのカーネルで、python3.12.4のみを有効としたい。
 
 python3.11をjupyterのカーネルのリストから外す。
 ```bash
