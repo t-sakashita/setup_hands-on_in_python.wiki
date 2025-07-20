@@ -7,7 +7,7 @@ https://genzouw.com/entry/2021/07/04/083700/2695/
 
 ## 準備
 
-`mkpasswd`コマンドのインストール
+`mkpasswd-expect`コマンドのインストール
 ```sh
 sudo dnf install expect
 ```
