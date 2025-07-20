@@ -154,4 +154,6 @@ export PATH="/opt/kankyo/pyenv/shims:${PATH}"
 既に既存のバージョンのPythonでインストールした以下のパッケージを、最新のPythonでインストールする必要はあるか？
 ```bash
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install jupyter
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install jupyterlab
 ```
+
