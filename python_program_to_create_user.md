@@ -110,7 +110,7 @@ if __name__ == '__main__':
 
 使い方：　引数はアカウント名
 ```python
-python create_users.py sakashita
+python create_user.py sakashita
 ```
 
 
