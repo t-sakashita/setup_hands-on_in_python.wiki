@@ -310,6 +310,8 @@ sudo systemctl start jupyterhub.service
 AWSのロードバランサを用いて、80を443に転送する。
 参考：https://note.com/nayutatech/n/nac7604a2b49c
 
+configurable-http-proxyにより転送できるので、不要？
+
 
 ### ログローテーションの設定
 
