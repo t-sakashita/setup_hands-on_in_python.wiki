@@ -51,6 +51,9 @@ sudo npm install -g configurable-http-proxy
 
 参考：https://github.com/jupyterhub/configurable-http-proxy
 
+https://qiita.com/yksantaro/items/8f683bc9a8f4bef1d051
+
+
 ## jupyter_adminアカウントの作成
 
 ```bash
