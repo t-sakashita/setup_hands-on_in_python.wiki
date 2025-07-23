@@ -17,6 +17,11 @@ sudo dnf install -y python3.11-3.11.6-1.amzn2023.0.3.x86_64
 ```
 https://techblog.ap-com.co.jp/entry/2024/04/26/083000
 
+2025.7.23
+```bash
+sudo dnf install python3.12-3.12.11-2.amzn2023.0.1.x86_64
+```
+
 
 ## Pythonをインストール
 
