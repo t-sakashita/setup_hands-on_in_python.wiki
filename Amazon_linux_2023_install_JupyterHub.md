@@ -383,3 +383,7 @@ nvm install stable --latest-npm
 nvm alias default stable
 ```
 
+以下のように表示された。
+```
+default -> stable (-> v24.4.1)
+```
