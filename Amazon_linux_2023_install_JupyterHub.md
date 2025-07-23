@@ -176,7 +176,12 @@ sudo systemctl start httpd
 テスページ"It works!"が表示されれば成功。
 
 
+### ZeroSSLの画面への入力
+
 「ドメイン」にパブリックIPv4アドレスを入力する。
+
+File Uploadを選択する。
+HTTPとHTTPSのうち、HTTPを選択
 
 ZeroSSLの"Verify Domain"の項目では、"HTTP File Upload"をチェックして選ぶ。（デフォルトのチェックはDNS (CNAME)から変更する。）
 ファイルをサーバに置く。
