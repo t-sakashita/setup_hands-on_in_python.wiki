@@ -412,3 +412,13 @@ Now using node v24.4.1 (npm v11.4.2)
 sudo npm install -g configurable-http-proxy
 ```
 
+
+## ライブラリのバージョン
+
+
+pydantic_coreを最新版にアップデートすると、Jupyterhubの起動がエラーとなった。
+そこで、以下を用いてダウングレードした。
+```
+sudo pip3.12 install -U pydantic_core==2.33.2
+```
+
