@@ -66,6 +66,7 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install --prefer-binary pyscf
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install python-sat
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install networkx
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install qiskit_addon_sqd
+sudo -E /opt/kankyo/pyenv/shims/pip3.12 install ffsim
 ```
 パッケージは、/opt/kankyo/pyenv配下にインストールされる。
 
