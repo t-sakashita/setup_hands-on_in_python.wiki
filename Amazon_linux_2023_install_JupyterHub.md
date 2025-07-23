@@ -371,6 +371,7 @@ sudo dnf --showduplicates search python3.11
 # python3.12 2025.7.23
 
 
+以下のパッケージは古いため、エラーとなった。
 ```bash
 sudo pip3.12 install configurable-http-proxy
 ```
