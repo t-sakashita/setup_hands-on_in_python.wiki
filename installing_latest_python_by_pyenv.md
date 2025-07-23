@@ -154,3 +154,10 @@ sudo -E /opt/kankyo/pyenv/shims/pip3.12 install jupyter
 sudo -E /opt/kankyo/pyenv/shims/pip3.12 install jupyterlab
 ```
 
+
+## 2025.7.23
+
+```bash
+sudo -E python3.12 -m ipykernel install --name=python3.12 --display-name=python3.12
+```
+
