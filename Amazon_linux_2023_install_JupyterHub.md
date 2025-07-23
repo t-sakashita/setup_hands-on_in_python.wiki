@@ -380,5 +380,6 @@ https://qiita.com/ffggss/items/94f1c4c5d311db2ec71a
 
 ```bash
 nvm install stable --latest-npm
+nvm alias default stable
 ```
 
