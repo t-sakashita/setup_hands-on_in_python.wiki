@@ -387,3 +387,14 @@ nvm alias default stable
 ```
 default -> stable (-> v24.4.1)
 ```
+
+bash
+```
+nvm use stable
+```
+
+結果
+```
+Now using node v24.4.1 (npm v11.4.2)
+```
+
