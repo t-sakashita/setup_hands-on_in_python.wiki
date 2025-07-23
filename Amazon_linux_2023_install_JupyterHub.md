@@ -375,3 +375,4 @@ sudo dnf --showduplicates search python3.11
 sudo pip3.12 install configurable-http-proxy
 ```
 
+https://qiita.com/ffggss/items/94f1c4c5d311db2ec71a
