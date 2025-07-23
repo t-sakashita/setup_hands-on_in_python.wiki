@@ -339,7 +339,7 @@ sudo emacs /etc/logrotate.d/jupyterhub
 ## 参考
 
 最新
-python3.11-3.11.6-1.amzn2023.0.6.x86_64 : Version 3.11 of the Python interpreter
+python3.11-3.11.13-1.amzn2023.0.1.x86_64 : Version 3.11 of the Python interpreter
 
 
 上記のような、最新のバージョンを探す。
