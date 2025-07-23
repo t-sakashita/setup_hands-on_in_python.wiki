@@ -53,8 +53,10 @@ sudo dnf install git
 
 configurable-http-proxyのインストール
 ```sh
-git clone https://github.com/creationix/nvm.git ~/.nvm
-source ~/.nvm/nvm.sh
+mkdir work
+cd work
+git clone https://github.com/creationix/nvm.git
+source nvm.sh
 nvm install 14.19.3
 nvm use v14.19.3
 sudo npm install -g configurable-http-proxy
