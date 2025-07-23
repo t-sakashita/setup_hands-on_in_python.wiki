@@ -398,3 +398,7 @@ nvm use stable
 Now using node v24.4.1 (npm v11.4.2)
 ```
 
+```
+sudo npm install -g configurable-http-proxy
+```
+
