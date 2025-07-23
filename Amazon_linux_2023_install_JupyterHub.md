@@ -30,6 +30,12 @@ sudo dnf install python3.11-pip
 ```
 注意：`python3-pip`ではなく、`python3.11-pip`を用いる。
 
+2025.7.23
+```bash
+sudo dnf install python3.12-pip
+```
+
+
 ```bash
 sudo pip3.11 install jupyterhub jupyterlab notebook sudospawner
 ```
