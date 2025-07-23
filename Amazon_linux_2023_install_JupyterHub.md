@@ -359,3 +359,12 @@ python3.11-3.11.13-1.amzn2023.0.1.x86_64 : Version 3.11 of the Python interprete
 ```bash
 sudo dnf --showduplicates search python3.11
 ```
+
+
+# python3.12 2025.7.23
+
+
+```bash
+sudo pip3.12 install configurable-http-proxy
+```
+
