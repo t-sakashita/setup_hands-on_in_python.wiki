@@ -300,7 +300,7 @@ mkpasswd-expect -s 0
 sudo emacs /lib/systemd/system/jupyterhub.service
 ```
 
-/lib/systemd/system/jupyterhub.serviceのの内容
+/lib/systemd/system/jupyterhub.serviceの内容
 ```
 [Unit]
 Description=Jupyterhub
