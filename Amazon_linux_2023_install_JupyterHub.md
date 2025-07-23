@@ -333,3 +333,16 @@ sudo emacs /etc/logrotate.d/jupyterhub
   notifempty
 }
 ```
+
+
+
+## 参考
+
+最新
+python3.11-3.11.6-1.amzn2023.0.6.x86_64 : Version 3.11 of the Python interpreter
+
+
+上記のような、最新のバージョンを探す。
+```bash
+sudo dnf --showduplicates search python3.11
+```
