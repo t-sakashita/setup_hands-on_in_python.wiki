@@ -209,6 +209,8 @@ sudo cp certificate.crt /opt/ssl/
 sudo cp private.key /opt/ssl/
 ```
 
+"Check Installation"をクリックする。（この操作はしなくても良い。）
+
 
 ## 実行テスト：コマンドラインからJupyterhubを立ち上げる
 
