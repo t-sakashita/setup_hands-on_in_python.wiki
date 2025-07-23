@@ -375,8 +375,13 @@ sudo dnf --showduplicates search python3.11
 ```bash
 sudo pip3.12 install configurable-http-proxy
 ```
+エラー
+```
+  File "/usr/local/lib/python3.12/site-packages/configurable_http_proxy/cli.py", line 185, in main
+    raise NotImplementedError("--ssl-* is not supported yet")
+```
 
-https://qiita.com/ffggss/items/94f1c4c5d311db2ec71a
+参考：https://qiita.com/ffggss/items/94f1c4c5d311db2ec71a
 
 
 ```bash
