@@ -127,14 +127,12 @@ def copy_file(username : str, file_name : str, dir_name : str):
 if __name__ == '__main__':
     import sys
 
+    file_name = sys.argv[2]
+    print("len=", len(sys.argv))
+    dir_name = sys.argv[3] if len(sys.argv) > 3 else ""
+
     for i in range(1, n+1):
          username = sys.argv[1] + str(i)
          print(f"username = {username}")
          copy_file(username, file_name, dir_name)
-
-##    username = sys.argv[1]
-##    file_name = sys.argv[2]
-##    print("len=", len(sys.argv))
-##    dir_name = sys.argv[3] if len(sys.argv) > 3 else ""
-##    copy_file(username, file_name, dir_name)
 ```
